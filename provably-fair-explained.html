@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Provably Fair Games Explained Step by Step | iGaming &amp; Crypto Insights</title>
+<meta name="description" content="How provably fair casino games use server seeds, client seeds, nonces and hashes so players can verify each result, and what provably fair cannot prove.">
+<link rel="canonical" href="https://arhamelaunchinfotech-star.github.io/igaming-crypto-insights/provably-fair-explained.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Provably fair games, explained step by step">
+<meta property="og:url" content="https://arhamelaunchinfotech-star.github.io/igaming-crypto-insights/provably-fair-explained.html">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Provably fair games, explained step by step",
+  "datePublished": "2026-12-18",
+  "dateModified": "2026-12-18",
+  "author": {"@type": "Organization", "name": "iGaming & Crypto Insights"},
+  "mainEntityOfPage": "https://arhamelaunchinfotech-star.github.io/igaming-crypto-insights/provably-fair-explained.html"
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="./">iGaming <span>&amp;</span> Crypto Insights</a>
+  <nav><a href="./">Home</a><a href="glossary.html">Glossary</a><a href="about.html">About</a></nav>
+</div></header>
+
+<main class="wrap">
+<article>
+  <h1>Provably fair games, explained step by step</h1>
+  <p class="meta">Crypto · Published 18 December 2026</p>
+
+  <p class="lede">"Provably fair" is a method that lets a player check, after a round, that the casino did not change the result once the bet was placed. It relies on cryptographic hashes rather than trust, which is why it became standard on crypto-first casinos. It is also easy to overstate, so it helps to know exactly what it proves.</p>
+
+  <h2>The three ingredients</h2>
+  <p><strong>The server seed</strong> is a random value the casino generates and keeps secret for now. Before any bet, the casino shows the player a hash of it, usually SHA-256. A hash works like a sealed envelope: it commits the casino to that seed without revealing it, and nobody can find a different seed that produces the same hash.</p>
+  <p><strong>The client seed</strong> is a value the player supplies or can change. Because the casino cannot know it in advance, it cannot pick a server seed that produces bad results for that player.</p>
+  <p><strong>The nonce</strong> is a counter that goes up by one with every bet, so each round under the same pair of seeds produces a different result.</p>
+
+  <h2>How a result is produced</h2>
+  <p>For each bet the game combines the server seed, client seed and nonce, typically with HMAC-SHA256, and turns the output into a game result: a dice number, a crash multiplier, a card order. The conversion rule is published, so anyone can run it.</p>
+
+  <h2>How a player verifies it</h2>
+  <p>When the player rotates to a new server seed, the casino reveals the old one. The player then checks two things. First, that hashing the revealed seed gives exactly the hash they were shown before betting. Second, that feeding the revealed server seed, their client seed and each nonce into the published formula reproduces every result they saw. If both match, the outcomes were fixed before the bets and were not altered afterwards. Many casinos offer a built-in verifier, but an independent script is the stronger check.</p>
+
+  <h2>What provably fair does not prove</h2>
+  <p>It does not prove the game's maths is generous. The formula that maps a hash to an outcome sets the house edge, and a verifiable game can still have a poor return to player. Read the published formula, or the stated RTP, separately.</p>
+  <p>It does not cover games from third-party studios. Most slots and live dealer games on a crypto casino come from providers whose random number generators are tested by independent labs, not verified by seed pairs. Those labs certify the RNG and the RTP across millions of rounds, which answers a different question.</p>
+  <p>It does not say anything about whether the operator is licensed, solvent or pays withdrawals on time. Those questions need the licence register and the operator's track record.</p>
+
+  <div class="note"><strong>Our reading:</strong> provably fair is a strong guarantee against one specific kind of cheating, result tampering after the bet. Operators should present it as that, alongside lab certification for third-party content, rather than as a general fairness badge.</div>
+
+  <h2>Related guides</h2>
+  <p>Provably fair games usually run on crypto balances. Learn how those balances are funded in our guide to <a href="crypto-payments-for-igaming.html">crypto payments for iGaming operators</a>.</p>
+</article>
+</main>
+
+<footer class="site-footer"><div class="wrap">
+  <p>iGaming &amp; Crypto Insights. Educational content only, not legal, financial or investment advice. Gambling is restricted or illegal in many places: check the law where you live and operate.</p>
+  <p><a href="./">Home</a> · <a href="glossary.html">Glossary</a> · <a href="about.html">About</a></p>
+</div></footer>
+</body>
+</html>
