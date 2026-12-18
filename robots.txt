@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://arhamelaunchinfotech-star.github.io/igaming-crypto-insights/sitemap.xml
+Sitemap: https://igamingcryptoinsights.github.io/sitemap.xml
