@@ -206,6 +206,7 @@ def head(custom, breadcrumb=None, prose=None):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b1220">
+<meta name="google-site-verification" content="XtDfPVoqamtLizllmKS9AjjZ2Bo2gI86KVIZeBtXQ_c">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
 <!--head-->
