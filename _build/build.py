@@ -35,6 +35,18 @@ CATS = {
 
 # slug, card title, short description, category, published, thumb label, menu blurb
 GUIDES = [
+    ("usdt-vs-usdc-for-igaming", "USDT vs USDC for iGaming operators",
+     "Which stablecoin to accept: networks and fees, EU rules under MiCA, freeze risk and supplier settlement.", "crypto", "2026-12-21", "USDT·USDC",
+     "Networks, MiCA, freeze risk and settlement"),
+    ("crypto-casino-kyc-aml", "KYC and AML for crypto casinos",
+     "When to verify players, how blockchain screening works, the travel rule and the red flags to watch.", "crypto", "2026-12-21", "KYC",
+     "Player checks, deposit screening, travel rule"),
+    ("casino-game-aggregators-explained", "Casino game aggregators explained",
+     "How one integration brings you thousands of games: studios, RGS, seamless wallets, fees and pitfalls.", "saas", "2026-12-21", "API",
+     "RGS, seamless wallets and aggregator fees"),
+    ("igaming-licences-compared", "iGaming licences compared",
+     "Curaçao, Malta, Isle of Man and Anjouan side by side: regulator fees, timelines, crypto rules and acceptance.", "saas", "2026-12-21", "Licence",
+     "Curaçao, Malta, Isle of Man, Anjouan"),
     ("crypto-payments-for-igaming", "How crypto payments work for iGaming operators",
      "Wallets, gateways, stablecoins, network fees, confirmations and the compliance work that still applies.", "crypto", "2026-12-18", "USDT",
      "Gateways, wallets, stablecoins and compliance"),
@@ -56,10 +68,10 @@ PAGES = {  # non-guide content pages that get the article layout
 GLOSSARY_KEYS = {
     "crypto": [("confirmation", "Blockchain confirmation"), ("cold-wallet", "Cold wallet"), ("hot-wallet", "Hot wallet"),
                ("stablecoin", "Stablecoin"), ("trc-20", "TRC-20"), ("erc-20", "ERC-20"), ("travel-rule", "Travel rule"),
-               ("provably-fair", "Provably fair"), ("kyc", "KYC")],
+               ("provably-fair", "Provably fair"), ("kyc", "KYC"), ("blockchain-analytics", "Blockchain analytics"), ("source-of-funds", "Source of funds"), ("mica", "MiCA")],
     "saas": [("aggregator", "Aggregator"), ("pam", "PAM"), ("back-office", "Back office"), ("turnkey", "Turnkey platform"),
              ("white-label", "White label"), ("ggr", "GGR"), ("ngr", "NGR"), ("revenue-share", "Revenue share"),
-             ("rtp", "RTP"), ("rng", "RNG"), ("volatility", "Volatility")],
+             ("rtp", "RTP"), ("rng", "RNG"), ("rgs", "RGS"), ("seamless-wallet", "Seamless wallet"), ("volatility", "Volatility")],
 }
 
 
@@ -99,8 +111,8 @@ def mega_link(slug, cat):
 def header(active=""):
     def cur(key):
         return ' aria-current="page"' if key == active else ""
-    crypto = "".join(mega_link(s[0], "crypto") for s in GUIDES if s[3] == "crypto")
-    saas = "".join(mega_link(s[0], "saas") for s in GUIDES if s[3] == "saas")
+    crypto = "".join(mega_link(s[0], "crypto") for s in [x for x in GUIDES if x[3] == "crypto"][:3])
+    saas = "".join(mega_link(s[0], "saas") for s in [x for x in GUIDES if x[3] == "saas"][:3])
     return f'''<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="topbar"><div class="container">
@@ -170,13 +182,24 @@ def footer():
 <script src="/assets/site.js" defer></script>'''
 
 
-def head(custom, breadcrumb=None):
-    bc = ""
+def faq_ld(prose):
+    m = re.search(r'<section class="faq">(.*?)</section>', prose or "", re.S)
+    if not m:
+        return ""
+    qa = re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", m.group(1), re.S)
+    ents = ",".join(
+        f'{{"@type":"Question","name":{json_str(re.sub(r"<[^>]+>", "", q))},"acceptedAnswer":{{"@type":"Answer","text":{json_str(re.sub(r"<[^>]+>", "", a))}}}}}'
+        for q, a in qa)
+    return f'\n<script type="application/ld+json" data-gen="faq">{{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{ents}]}}</script>'
+
+
+def head(custom, breadcrumb=None, prose=None):
+    bc = faq_ld(prose)
     if breadcrumb:
         items = ",".join(
             f'{{"@type":"ListItem","position":{i + 1},"name":{json_str(n)},"item":"{SITE}{u}"}}'
             for i, (n, u) in enumerate(breadcrumb))
-        bc = f'\n<script type="application/ld+json" data-gen="breadcrumb">{{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{items}]}}</script>'
+        bc += f'\n<script type="application/ld+json" data-gen="breadcrumb">{{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{items}]}}</script>'
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -328,7 +351,7 @@ def build_content_page(slug):
 
     lede_html = f'<p class="lede"><!--lede-->{lede}<!--/lede--></p>' if lede else '<!--lede--><!--/lede-->'
     meta_html = f'<div class="meta">{meta}</div>' if meta else ""
-    out = f'''{head(head_custom, trail)}
+    out = f'''{head(head_custom, trail, prose)}
 {header(active)}
 <main id="main">
 <div class="page-head"><div class="container">
@@ -356,7 +379,7 @@ def key_terms(cat):
 
 def build_home():
     n_terms = len(re.findall(r"<dt ", (ROOT / "glossary.html").read_text(encoding="utf-8")))
-    panel = "".join(f'<a href="/{s[0]}.html">{s[1]}<small>{read_time(s[0])} min</small></a>' for s in GUIDES)
+    panel = "".join(f'<a href="/{s[0]}.html">{s[1]}<small>{read_time(s[0])} min</small></a>' for s in GUIDES[:5])
     custom = f'''<title>{NAME}: Guides for Operators and SaaS Teams</title>
 <meta name="description" content="Plain-English guides on iGaming platforms, crypto payments, provably fair games and the metrics that iGaming SaaS and operator teams use every day.">
 <link rel="canonical" href="{SITE}/">
@@ -379,7 +402,7 @@ def build_home():
 </script>'''
     az = "".join(f'<a href="/glossary.html#{k}">{L}</a>' for L, k in [
         ("A", "aggregator"), ("B", "back-office"), ("C", "cold-wallet"), ("E", "erc-20"), ("G", "ggr"), ("H", "hot-wallet"),
-        ("K", "kyc"), ("N", "ngr"), ("P", "pam"), ("R", "revenue-share"), ("S", "stablecoin"), ("T", "travel-rule"),
+        ("K", "kyc"), ("M", "mica"), ("N", "ngr"), ("P", "pam"), ("R", "revenue-share"), ("S", "stablecoin"), ("T", "travel-rule"),
         ("V", "volatility"), ("W", "white-label")])
     out = f'''{head(custom)}
 {header("home")}
@@ -453,7 +476,7 @@ HUBS = {
         "desc": "Guides to crypto deposits, withdrawals, stablecoins, blockchain networks and provably fair games for online casino and sportsbook operators.",
         "lede": "Crypto changes how money moves through an online casino or sportsbook. Deposits settle on public blockchains, balances can sit in stablecoins, and some games let players check each result themselves. These guides cover the mechanics and the trade-offs behind each choice.",
         "body": [
-            ("What this hub covers", "The guides here follow a player's money and a game's result from end to end. The payments guide walks through the cashier: how deposit addresses are issued, how many confirmations to wait for, when to convert to fiat, and how hot and cold wallets split the job of paying out. The provably fair guide explains how seed pairs and hashes let a player check that a result was fixed before the bet, and where that guarantee stops."),
+            ("What this hub covers", "The guides here follow a player's money and a game's result from end to end. The payments guide walks through the cashier: how deposit addresses are issued, how many confirmations to wait for, when to convert to fiat, and how hot and cold wallets split the job of paying out. The <a href=\"/usdt-vs-usdc-for-igaming.html\">USDT vs USDC guide</a> helps you choose stablecoins and networks, and the <a href=\"/crypto-casino-kyc-aml.html\">KYC and AML guide</a> covers player checks and deposit screening. The provably fair guide explains how seed pairs and hashes let a player check that a result was fixed before the bet, and where that guarantee stops."),
             ("Where to start", "If you are deciding whether to add crypto to a cashier, start with <a href=\"/crypto-payments-for-igaming.html\">how crypto payments work for iGaming operators</a>, because custody and network choices shape every later decision. If you already run crypto balances and want to offer verifiable games, go to <a href=\"/provably-fair-explained.html\">provably fair games, explained</a>."),
             ("Compliance still applies", "Accepting crypto does not remove know-your-customer or anti-money-laundering duties, and some licensing authorities do not allow it at all. Treat these guides as background for a conversation with your licensing authority and legal adviser, not as a substitute for one."),
         ],
@@ -464,7 +487,7 @@ HUBS = {
         "desc": "Guides to iGaming platform models (turnkey, white label, self-build) and the GGR, NGR and player metrics that platform fees and revenue share deals are built on.",
         "lede": "Most online casinos and sportsbooks run on software they license rather than build. These guides explain the platform models on offer, what each one leaves you responsible for, and the revenue metrics that every supplier deal is priced on.",
         "body": [
-            ("What this hub covers", "Two questions come up in almost every platform conversation: who holds the licence and controls the product, and what the supplier takes in return. The platform models guide compares white label, turnkey and self-build on licence, control, speed and cost. The metrics guide explains GGR, NGR, hold, RTP and the player numbers that revenue share terms, affiliate deals and investor reports are calculated from."),
+            ("What this hub covers", "Two questions come up in almost every platform conversation: who holds the licence and controls the product, and what the supplier takes in return. The platform models guide compares white label, turnkey and self-build on licence, control, speed and cost. The <a href=\"/igaming-licences-compared.html\">licence comparison</a> sets Curaçao, Malta, the Isle of Man and Anjouan side by side, and <a href=\"/casino-game-aggregators-explained.html\">casino game aggregators explained</a> shows how games reach your lobby. The metrics guide explains GGR, NGR, hold, RTP and the player numbers that revenue share terms, affiliate deals and investor reports are calculated from."),
             ("Where to start", "If you are choosing how to launch, read <a href=\"/igaming-platform-models.html\">turnkey, white label or self-build?</a> first. If you are comparing supplier proposals, read <a href=\"/igaming-metrics-ggr-ngr.html\">GGR, NGR and the metrics behind iGaming deals</a> before you compare percentages, because a share of GGR and a share of NGR can be very different amounts of money."),
             ("Reading supplier terms", "Percentages in a proposal only mean something once you know the base they apply to, which deductions come off first, and whether minimum fees apply in quiet months. The glossary entries below are a quick way to check terms as you read a contract."),
         ],

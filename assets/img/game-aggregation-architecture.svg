@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-labelledby="t">
+<title id="t">How a casino game aggregator connects studios to a casino</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker></defs>
+<rect width="760" height="420" rx="18" fill="#f7f8fa"/>
+<text x="30" y="42" fill="#111827" font-size="20" font-weight="800">One integration, many studios</text>
+<text x="30" y="64" fill="#6b7280" font-size="13">Bets and wins travel both ways on every spin.</text>
+<g font-size="13" fill="#111827">
+<rect x="30" y="90" width="160" height="52" rx="10" fill="#fff" stroke="#e5e7eb"/><text x="46" y="113" font-weight="700">Slot studio A</text><text x="46" y="131" fill="#6b7280" font-size="12">RGS + certified RNG</text>
+<rect x="30" y="154" width="160" height="52" rx="10" fill="#fff" stroke="#e5e7eb"/><text x="46" y="177" font-weight="700">Slot studio B</text><text x="46" y="195" fill="#6b7280" font-size="12">RGS + certified RNG</text>
+<rect x="30" y="218" width="160" height="52" rx="10" fill="#fff" stroke="#e5e7eb"/><text x="46" y="241" font-weight="700">Live casino studio</text><text x="46" y="259" fill="#6b7280" font-size="12">Streamed tables</text>
+<rect x="30" y="282" width="160" height="52" rx="10" fill="#fff" stroke="#e5e7eb"/><text x="46" y="305" font-weight="700">Table games studio</text><text x="46" y="323" fill="#6b7280" font-size="12">RGS + certified RNG</text>
+<text x="110" y="362" text-anchor="middle" fill="#6b7280" font-size="12">…dozens more</text>
+</g>
+<g stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#a)" marker-start="url(#a)">
+<path d="M192 116L268 196"/><path d="M192 180L268 206"/><path d="M192 244L268 216"/><path d="M192 308L268 226"/>
+<path d="M442 211H488"/><path d="M632 211H660"/>
+</g>
+<rect x="270" y="150" width="170" height="122" rx="14" fill="#7c5cff"/>
+<text x="355" y="184" text-anchor="middle" fill="#fff" font-size="16" font-weight="800">Aggregator</text>
+<text x="355" y="208" text-anchor="middle" fill="#efebff" font-size="12">One standard API</text>
+<text x="355" y="226" text-anchor="middle" fill="#efebff" font-size="12">Game catalogue</text>
+<text x="355" y="244" text-anchor="middle" fill="#efebff" font-size="12">Campaigns, reporting</text>
+<rect x="490" y="140" width="140" height="142" rx="14" fill="#0b1220"/>
+<text x="560" y="172" text-anchor="middle" fill="#fff" font-size="15" font-weight="800">Casino</text>
+<text x="560" y="190" text-anchor="middle" fill="#fff" font-size="15" font-weight="800">platform</text>
+<text x="560" y="216" text-anchor="middle" fill="#9aa6bd" font-size="12">PAM + wallet</text>
+<text x="560" y="234" text-anchor="middle" fill="#9aa6bd" font-size="12">Limits, bonuses</text>
+<text x="560" y="252" text-anchor="middle" fill="#9aa6bd" font-size="12">Back office</text>
+<circle cx="700" cy="196" r="26" fill="#0e9f6e"/><circle cx="700" cy="188" r="8" fill="#fff"/><path d="M686 210a14 10 0 0128 0" fill="#fff"/>
+<text x="700" y="246" text-anchor="middle" fill="#111827" font-size="13" font-weight="700">Player</text>
+<rect x="270" y="300" width="360" height="74" rx="12" fill="#fff" stroke="#e5e7eb"/>
+<text x="286" y="326" fill="#111827" font-size="13" font-weight="700">Who does what</text>
+<text x="286" y="346" fill="#374151" font-size="12">Studio decides the result. Aggregator routes it.</text>
+<text x="286" y="363" fill="#374151" font-size="12">Platform holds the money and applies the rules.</text>
+</svg>

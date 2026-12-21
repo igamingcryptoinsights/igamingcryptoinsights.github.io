@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-labelledby="t">
+<title id="t">How a crypto deposit is screened before it is credited</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker></defs>
+<rect width="760" height="420" rx="18" fill="#f7f8fa"/>
+<text x="30" y="42" fill="#111827" font-size="20" font-weight="800">From blockchain to balance: deposit screening</text>
+<g font-size="14" font-weight="700" fill="#fff" text-anchor="middle">
+<rect x="30" y="80" width="150" height="70" rx="12" fill="#0b1220"/><text x="105" y="111">Player sends</text><text x="105" y="130">coins</text>
+<rect x="215" y="80" width="150" height="70" rx="12" fill="#0b1220"/><text x="290" y="111">Blockchain</text><text x="290" y="130">confirmations</text>
+<rect x="400" y="80" width="150" height="70" rx="12" fill="#7c5cff"/><text x="475" y="111">Analytics</text><text x="475" y="130">screening</text>
+<rect x="585" y="80" width="145" height="70" rx="12" fill="#7c5cff"/><text x="657" y="111">Risk score</text><text x="657" y="130">returned</text>
+</g>
+<g stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M180 115H213"/><path d="M365 115H398"/><path d="M550 115H583"/>
+<path d="M657 150V190H140V228"/><path d="M657 190V228"/><path d="M398 190V228"/>
+</g>
+<g>
+<rect x="40" y="230" width="200" height="150" rx="12" fill="#e7f7f0" stroke="#0e9f6e"/>
+<text x="56" y="258" fill="#0b7a55" font-size="13" font-weight="800">LOW RISK</text>
+<text x="56" y="284" fill="#111827" font-size="14" font-weight="700">Credit automatically</text>
+<text x="56" y="308" fill="#374151" font-size="13">Most deposits end here.</text>
+<text x="56" y="327" fill="#374151" font-size="13">Sweep to main wallet</text>
+<text x="56" y="346" fill="#374151" font-size="13">after screening.</text>
+</g>
+<g>
+<rect x="298" y="230" width="200" height="150" rx="12" fill="#fff7e0" stroke="#f5b70a"/>
+<text x="314" y="258" fill="#a07400" font-size="13" font-weight="800">MEDIUM RISK</text>
+<text x="314" y="284" fill="#111827" font-size="14" font-weight="700">Hold for review</text>
+<text x="314" y="308" fill="#374151" font-size="13">Analyst checks history,</text>
+<text x="314" y="327" fill="#374151" font-size="13">may ask the player for</text>
+<text x="314" y="346" fill="#374151" font-size="13">more information.</text>
+</g>
+<g>
+<rect x="556" y="230" width="174" height="150" rx="12" fill="#fdecec" stroke="#e5484d"/>
+<text x="572" y="258" fill="#c6282d" font-size="13" font-weight="800">HIGH RISK</text>
+<text x="572" y="284" fill="#111827" font-size="14" font-weight="700">Do not credit</text>
+<text x="572" y="308" fill="#374151" font-size="13">Isolate the funds,</text>
+<text x="572" y="327" fill="#374151" font-size="13">document and report</text>
+<text x="572" y="346" fill="#374151" font-size="13">as policy requires.</text>
+</g>
+</svg>

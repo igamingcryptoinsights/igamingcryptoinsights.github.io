@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Cost and effort versus partner acceptance for four licences</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker></defs>
+<rect width="760" height="420" rx="18" fill="#f7f8fa"/>
+<text x="30" y="42" fill="#111827" font-size="20" font-weight="800">Cost and effort vs partner acceptance</text>
+<text x="30" y="64" fill="#6b7280" font-size="13">Our reading, not a ranking. Positions are relative.</text>
+<rect x="90" y="86" width="620" height="270" rx="10" fill="#fff" stroke="#e5e7eb"/>
+<path d="M400 86V356M90 221H710" stroke="#eef0f3" stroke-width="2"/>
+<g stroke="#6b7280" stroke-width="2" marker-end="url(#a)"><path d="M90 356H716"/><path d="M90 356V80"/></g>
+<text x="400" y="384" text-anchor="middle" fill="#374151" font-size="13" font-weight="700">Cost, time and compliance effort →</text>
+<text x="40" y="221" text-anchor="middle" fill="#374151" font-size="13" font-weight="700" transform="rotate(-90 40 221)">Bank, studio and partner acceptance →</text>
+<g font-size="14" font-weight="800">
+<circle cx="170" cy="306" r="30" fill="#e0731b" opacity=".9"/><text x="170" y="311" text-anchor="middle" fill="#fff" font-size="12">Anjouan</text>
+<circle cx="345" cy="214" r="36" fill="#0e9f6e" opacity=".9"/><text x="345" y="219" text-anchor="middle" fill="#fff" font-size="13">Curaçao</text>
+<circle cx="535" cy="150" r="38" fill="#2775ca" opacity=".9"/><text x="535" y="148" text-anchor="middle" fill="#fff" font-size="12">Isle of</text><text x="535" y="163" text-anchor="middle" fill="#fff" font-size="12">Man</text>
+<circle cx="640" cy="118" r="40" fill="#7c5cff" opacity=".9"/><text x="640" y="123" text-anchor="middle" fill="#fff" font-size="13">Malta</text>
+</g>
+<text x="108" y="112" fill="#6b7280" font-size="12">Best value zone:</text><text x="108" y="128" fill="#6b7280" font-size="12">high acceptance, low cost</text><text x="108" y="144" fill="#6b7280" font-size="12">(rarely exists)</text>
+</svg>

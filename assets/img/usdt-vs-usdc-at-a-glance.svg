@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-labelledby="t">
+<title id="t">USDT vs USDC at a glance</title>
+<rect width="760" height="400" rx="18" fill="#0b1220"/>
+<text x="380" y="44" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">USDT vs USDC at a glance</text>
+<g>
+<rect x="30" y="70" width="330" height="300" rx="14" fill="#13202e" stroke="#26a17b" stroke-width="2"/>
+<circle cx="74" cy="112" r="24" fill="#26a17b"/><text x="74" y="120" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">₮</text>
+<text x="110" y="108" fill="#fff" font-size="22" font-weight="800">USDT</text><text x="110" y="128" fill="#9aa6bd" font-size="13">Issued by Tether</text>
+<g font-size="14" fill="#d5dcea">
+<text x="52" y="170" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">MAIN NETWORKS</text><text x="52" y="190">Tron · Ethereum · BNB Chain</text>
+<text x="52" y="224" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">EU STATUS (MiCA)</text><text x="52" y="244">Issuer not authorised</text>
+<text x="52" y="278" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">FREEZING</text><text x="52" y="298">Proactive, often on police request</text>
+<text x="52" y="332" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">BEST FOR</text><text x="52" y="352">Most global player deposits</text>
+</g></g>
+<g>
+<rect x="400" y="70" width="330" height="300" rx="14" fill="#13202e" stroke="#2775ca" stroke-width="2"/>
+<circle cx="444" cy="112" r="24" fill="#2775ca"/><text x="444" y="120" text-anchor="middle" fill="#fff" font-size="20" font-weight="800">$</text>
+<text x="480" y="108" fill="#fff" font-size="22" font-weight="800">USDC</text><text x="480" y="128" fill="#9aa6bd" font-size="13">Issued by Circle</text>
+<g font-size="14" fill="#d5dcea">
+<text x="422" y="170" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">MAIN NETWORKS</text><text x="422" y="190">Ethereum · Solana · Base</text>
+<text x="422" y="224" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">EU STATUS (MiCA)</text><text x="422" y="244">Issuer authorised in France</text>
+<text x="422" y="278" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">FREEZING</text><text x="422" y="298">Tied to laws and court orders</text>
+<text x="422" y="332" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">BEST FOR</text><text x="422" y="352">Regulated partners, settlement</text>
+</g></g>
+<circle cx="380" cy="220" r="22" fill="#f5b70a"/><text x="380" y="226" text-anchor="middle" fill="#0b1220" font-size="14" font-weight="800">vs</text>
+</svg>

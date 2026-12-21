@@ -345,3 +345,17 @@ dl.glossary dd { margin: 8px 0 0; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Figures, FAQ, sources ---------- */
+.prose figure { margin: 34px 0; }
+.prose figure img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); box-shadow: var(--shadow); background: var(--surface); }
+.prose figcaption { font: 14px/1.5 var(--sans); color: var(--muted); margin-top: 10px; text-align: center; }
+.prose ul li, .prose ol li { margin: 6px 0; }
+.prose .faq { margin-top: 48px; padding: 8px 28px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.prose .faq h2 { margin-top: 24px; }
+.prose .faq h3 { font-size: 18px; margin: 22px 0 4px; padding-top: 16px; border-top: 1px solid var(--line); }
+.prose .faq h2 + h3 { border-top: 0; padding-top: 0; }
+.prose .faq p { margin: 0; font-size: 17px; }
+.prose .sources { font: 14px/1.7 var(--sans); color: var(--muted); }
+.card-thumb { font-size: 30px; }
+@media (max-width: 640px) { .prose .faq { padding: 4px 18px 16px; } }

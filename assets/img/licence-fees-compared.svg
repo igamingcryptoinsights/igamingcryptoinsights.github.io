@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Reported regulator fees for four iGaming licences</title>
+<rect width="760" height="420" rx="18" fill="#0b1220"/>
+<text x="30" y="44" fill="#fff" font-size="20" font-weight="800">Reported regulator fees, B2C online casino</text>
+<text x="30" y="66" fill="#9aa6bd" font-size="13">In each regulator's currency. Company, staff, legal and audit costs come on top.</text>
+<g>
+<rect x="30" y="90" width="165" height="290" rx="14" fill="#13202e" stroke="#24304a"/>
+<rect x="30" y="90" width="165" height="8" rx="4" fill="#0e9f6e"/>
+<text x="48" y="130" fill="#fff" font-size="18" font-weight="800">Curaçao</text>
+<text x="48" y="150" fill="#9aa6bd" font-size="12">CGA · LOK</text>
+<text x="48" y="190" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">APPLICATION</text><text x="48" y="214" fill="#fff" font-size="22" font-weight="800">€4,592</text>
+<text x="48" y="254" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">ANNUAL</text><text x="48" y="278" fill="#fff" font-size="22" font-weight="800">€47,450</text>
+<text x="48" y="320" fill="#5ee0b0" font-size="12">Crypto: allowed</text><text x="48" y="340" fill="#9aa6bd" font-size="12">Timeline: months</text>
+</g>
+<g>
+<rect x="212" y="90" width="165" height="290" rx="14" fill="#13202e" stroke="#24304a"/>
+<rect x="212" y="90" width="165" height="8" rx="4" fill="#7c5cff"/>
+<text x="230" y="130" fill="#fff" font-size="18" font-weight="800">Malta</text>
+<text x="230" y="150" fill="#9aa6bd" font-size="12">MGA</text>
+<text x="230" y="190" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">APPLICATION</text><text x="230" y="214" fill="#fff" font-size="22" font-weight="800">€5,000</text>
+<text x="230" y="254" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">ANNUAL</text><text x="230" y="278" fill="#fff" font-size="22" font-weight="800">€25,000</text>
+<text x="230" y="296" fill="#9aa6bd" font-size="11">+ compliance contribution</text><text x="230" y="310" fill="#9aa6bd" font-size="11">(casino minimum €15,000)</text>
+<text x="230" y="340" fill="#f5b70a" font-size="12">Crypto: tightly restricted</text>
+</g>
+<g>
+<rect x="394" y="90" width="165" height="290" rx="14" fill="#13202e" stroke="#24304a"/>
+<rect x="394" y="90" width="165" height="8" rx="4" fill="#2775ca"/>
+<text x="412" y="130" fill="#fff" font-size="18" font-weight="800">Isle of Man</text>
+<text x="412" y="150" fill="#9aa6bd" font-size="12">GSC</text>
+<text x="412" y="190" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">APPLICATION</text><text x="412" y="214" fill="#fff" font-size="22" font-weight="800">£5,250</text>
+<text x="412" y="254" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">ANNUAL</text><text x="412" y="278" fill="#fff" font-size="22" font-weight="800">£36,750</text>
+<text x="412" y="320" fill="#5ee0b0" font-size="12">Crypto: allowed</text><text x="412" y="340" fill="#9aa6bd" font-size="12">Needs local substance</text>
+</g>
+<g>
+<rect x="576" y="90" width="154" height="290" rx="14" fill="#13202e" stroke="#24304a"/>
+<rect x="576" y="90" width="154" height="8" rx="4" fill="#e0731b"/>
+<text x="594" y="130" fill="#fff" font-size="18" font-weight="800">Anjouan</text>
+<text x="594" y="150" fill="#9aa6bd" font-size="12">Comoros</text>
+<text x="594" y="190" fill="#9aa6bd" font-size="11" font-weight="700" letter-spacing="1">FIRST YEAR</text><text x="594" y="214" fill="#fff" font-size="20" font-weight="800">~€17,000</text><text x="594" y="238" fill="#fff" font-size="20" font-weight="800">to €21,000</text>
+<text x="594" y="278" fill="#9aa6bd" font-size="11">All-in, as advertised</text><text x="594" y="292" fill="#9aa6bd" font-size="11">by licensing agents</text>
+<text x="594" y="320" fill="#5ee0b0" font-size="12">Crypto: allowed</text><text x="594" y="340" fill="#9aa6bd" font-size="12">Timeline: weeks</text>
+</g>
+<text x="30" y="404" fill="#6b7280" font-size="11">Sources: licensing advisers' 2026 guides. Check the regulator's current fee schedule before budgeting.</text>
+</svg>

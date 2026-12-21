@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Three tiers of KYC checks at a crypto casino</title>
+<rect width="760" height="360" rx="18" fill="#f7f8fa"/>
+<text x="30" y="42" fill="#111827" font-size="20" font-weight="800">KYC in three tiers</text>
+<text x="30" y="64" fill="#6b7280" font-size="13">Checks step up as money and risk grow. Your licence sets the exact triggers.</text>
+<path d="M60 320 L700 320" stroke="#d1d5db" stroke-width="2"/>
+<g>
+<rect x="40" y="220" width="210" height="100" rx="12" fill="#e7f7f0" stroke="#0e9f6e"/>
+<text x="56" y="248" fill="#0b7a55" font-size="12" font-weight="800" letter-spacing="1">TIER 1 · SIGN-UP</text>
+<text x="56" y="272" fill="#111827" font-size="13">Name, date of birth, address</text>
+<text x="56" y="291" fill="#111827" font-size="13">Sanctions and PEP screening</text>
+<text x="56" y="310" fill="#111827" font-size="13">Country blocks</text>
+</g>
+<g>
+<rect x="275" y="160" width="210" height="160" rx="12" fill="#efebff" stroke="#7c5cff"/>
+<text x="291" y="188" fill="#7c5cff" font-size="12" font-weight="800" letter-spacing="0.5">TIER 2 · PRE-WITHDRAWAL</text>
+<text x="291" y="214" fill="#111827" font-size="13">Government ID document</text>
+<text x="291" y="233" fill="#111827" font-size="13">Selfie or liveness check</text>
+<text x="291" y="252" fill="#111827" font-size="13">Proof of address</text>
+<text x="291" y="271" fill="#111827" font-size="13">Wallet ownership where</text>
+<text x="291" y="288" fill="#111827" font-size="13">a partner requires it</text>
+</g>
+<g>
+<rect x="510" y="100" width="210" height="220" rx="12" fill="#fdf0e4" stroke="#e0731b"/>
+<text x="526" y="128" fill="#e0731b" font-size="12" font-weight="800" letter-spacing="1">TIER 3 · ENHANCED (EDD)</text>
+<text x="526" y="154" fill="#111827" font-size="13">Source of funds evidence</text>
+<text x="526" y="173" fill="#111827" font-size="13">Source of wealth if needed</text>
+<text x="526" y="192" fill="#111827" font-size="13">Deeper blockchain review</text>
+<text x="526" y="211" fill="#111827" font-size="13">Senior sign-off</text>
+<text x="526" y="244" fill="#6b7280" font-size="12">Triggered by high spend,</text>
+<text x="526" y="261" fill="#6b7280" font-size="12">unusual patterns or</text>
+<text x="526" y="278" fill="#6b7280" font-size="12">higher-risk countries</text>
+</g>
+<text x="700" y="344" text-anchor="end" fill="#6b7280" font-size="12">More money, more risk →</text>
+</svg>

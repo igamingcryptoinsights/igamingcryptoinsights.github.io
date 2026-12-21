@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Seamless wallet compared with transfer wallet</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker></defs>
+<rect width="760" height="380" rx="18" fill="#f7f8fa"/>
+<g>
+<rect x="20" y="20" width="350" height="340" rx="14" fill="#fff" stroke="#0e9f6e" stroke-width="2"/>
+<text x="40" y="54" fill="#0b7a55" font-size="18" font-weight="800">Seamless wallet</text>
+<text x="40" y="74" fill="#6b7280" font-size="12">One balance, settled on every bet</text>
+<rect x="40" y="100" width="130" height="70" rx="10" fill="#0b1220"/><text x="105" y="130" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Casino wallet</text><text x="105" y="150" text-anchor="middle" fill="#5ee0b0" font-size="13">Balance: 100</text>
+<rect x="220" y="100" width="130" height="70" rx="10" fill="#7c5cff"/><text x="285" y="140" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Game server</text>
+<g stroke="#6b7280" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"><path d="M172 135H218"/></g>
+<text x="195" y="190" text-anchor="middle" fill="#374151" font-size="12">bet / win / rollback, live</text>
+<g font-size="13" fill="#111827"><text x="40" y="232">✓ Players see one balance</text><text x="40" y="256">✓ Limits and self-exclusion work</text><text x="40" y="280">✓ Simple reconciliation</text><text x="40" y="304" fill="#6b7280">– Needs a fast, reliable wallet API</text></g>
+<text x="40" y="340" fill="#0b7a55" font-size="12" font-weight="800">TODAY'S STANDARD</text>
+</g>
+<g>
+<rect x="390" y="20" width="350" height="340" rx="14" fill="#fff" stroke="#e0731b" stroke-width="2"/>
+<text x="410" y="54" fill="#e0731b" font-size="18" font-weight="800">Transfer wallet</text>
+<text x="410" y="74" fill="#6b7280" font-size="12">Money moves into a separate game balance</text>
+<rect x="410" y="100" width="130" height="70" rx="10" fill="#0b1220"/><text x="475" y="130" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Casino wallet</text><text x="475" y="150" text-anchor="middle" fill="#5ee0b0" font-size="13">Balance: 60</text>
+<rect x="590" y="100" width="130" height="70" rx="10" fill="#7c5cff"/><text x="655" y="130" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Game balance</text><text x="655" y="150" text-anchor="middle" fill="#efebff" font-size="13">Balance: 40</text>
+<g stroke="#6b7280" stroke-width="2" marker-end="url(#a)"><path d="M542 122H588"/><path d="M588 150H542"/></g>
+<text x="565" y="190" text-anchor="middle" fill="#374151" font-size="12">transfer in, play, transfer out</text>
+<g font-size="13" fill="#111827"><text x="410" y="232">✓ Quicker to integrate</text><text x="410" y="256">✓ Copes with slow connections</text><text x="410" y="280" fill="#6b7280">– Split balances confuse players</text><text x="410" y="304" fill="#6b7280">– Harder limits and reconciliation</text></g>
+<text x="410" y="340" fill="#e0731b" font-size="12" font-weight="800">MAINLY OLDER INTEGRATIONS</text>
+</g>
+</svg>
