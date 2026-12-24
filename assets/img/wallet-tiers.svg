@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Hot, warm and cold wallet tiers at a crypto casino</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#5b6472"/></marker></defs>
+<rect x="0" y="0" width="760" height="380" rx="18" fill="#f7f8fa"/>
+<text x="30" y="42" fill="#111827" font-size="20" font-weight="800">Three tiers of casino crypto storage</text>
+<text x="30" y="64" fill="#5b6472" font-size="13">The closer a wallet is to the internet, the less it should hold.</text>
+<rect x="30" y="100" width="210" height="170" rx="12" fill="#fdf0e4" stroke="#e0731b"/>
+<text x="48" y="130" fill="#111827" font-size="13" font-weight="800">HOT WALLET</text>
+<text x="48" y="160" fill="#111827" font-size="13">Online, signs automatically</text>
+<text x="48" y="185" fill="#111827" font-size="13">Pays routine withdrawals</text>
+<text x="48" y="210" fill="#111827" font-size="13">About 1 to 2 days of payouts</text>
+<text x="48" y="235" fill="#111827" font-size="13">At risk if a server is breached</text>
+<rect x="275" y="100" width="210" height="170" rx="12" fill="#efebff" stroke="#7c5cff"/>
+<text x="293" y="130" fill="#111827" font-size="13" font-weight="800">WARM WALLET</text>
+<text x="293" y="160" fill="#111827" font-size="13">Two or more approvers</text>
+<text x="293" y="185" fill="#111827" font-size="13">Refills the hot wallet</text>
+<text x="293" y="210" fill="#111827" font-size="13">Covers sudden surges</text>
+<text x="293" y="235" fill="#111827" font-size="13">Reachable the same day</text>
+<rect x="520" y="100" width="210" height="170" rx="12" fill="#e7f7f0" stroke="#0e9f6e"/>
+<text x="538" y="130" fill="#111827" font-size="13" font-weight="800">COLD WALLET</text>
+<text x="538" y="160" fill="#111827" font-size="13">Keys kept offline</text>
+<text x="538" y="185" fill="#111827" font-size="13">Several key holders</text>
+<text x="538" y="210" fill="#111827" font-size="13">Holds everything else</text>
+<text x="538" y="235" fill="#111827" font-size="13">Slow to move, on purpose</text>
+<path d="M272 215 L243 215" stroke="#5b6472" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M517 215 L488 215" stroke="#5b6472" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M135 274 V318 H625 V276" stroke="#5b6472" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="380" y="310" fill="#111827" font-size="13" font-weight="700" text-anchor="middle">Excess above the ceiling is swept to cold automatically</text>
+<text x="380" y="346" fill="#5b6472" font-size="13" text-anchor="middle">Refills travel left, and only with approval</text>
+</svg>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<meta name="google-site-verification" content="XtDfPVoqamtLizllmKS9AjjZ2Bo2gI86KVIZeBtXQ_c">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<!--head-->
+<title>Hot Wallet vs Cold Wallet for Crypto Casinos Explained</title>
+<meta name="description" content="Hot vs cold wallets for crypto casinos: how much to keep online, a sizing formula, multisig vs MPC, withdrawal limits and lessons from recent hacks.">
+<link rel="canonical" href="https://igamingcryptoinsights.github.io/hot-wallet-vs-cold-wallet-crypto-casino.html">
+<meta property="og:site_name" content="iGaming &amp; Crypto Insights">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Hot wallet vs cold wallet: how crypto casinos should store funds">
+<meta property="og:description" content="Hot vs cold wallets for crypto casinos: how much to keep online, a sizing formula, multisig vs MPC, withdrawal limits and lessons from recent hacks.">
+<meta property="og:url" content="https://igamingcryptoinsights.github.io/hot-wallet-vs-cold-wallet-crypto-casino.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Hot wallet vs cold wallet: how crypto casinos should store funds",
+  "description": "Hot vs cold wallets for crypto casinos: how much to keep online, a sizing formula, multisig vs MPC, withdrawal limits and lessons from recent hacks.",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "inLanguage": "en",
+  "image": "https://igamingcryptoinsights.github.io/assets/img/wallet-tiers.svg",
+  "author": {
+    "@type": "Organization",
+    "name": "iGaming & Crypto Insights",
+    "url": "https://igamingcryptoinsights.github.io/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "iGaming & Crypto Insights",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://igamingcryptoinsights.github.io/assets/favicon.svg"
+    }
+  },
+  "mainEntityOfPage": "https://igamingcryptoinsights.github.io/hot-wallet-vs-cold-wallet-crypto-casino.html"
+}
+</script>
+
+<meta name="twitter:card" content="summary">
+<!--/head-->
+<script type="application/ld+json" data-gen="faq">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between a hot wallet and a cold wallet?","acceptedAnswer":{"@type":"Answer","text":"A hot wallet is connected to the internet and can send crypto automatically. A cold wallet keeps its keys offline or behind several approvals, so it is slower to use and much harder to steal from."}},{"@type":"Question","name":"What percentage of funds should a crypto casino keep in cold storage?","acceptedAnswer":{"@type":"Answer","text":"No standard percentage applies to every casino. Work out the hot wallet from peak withdrawals and refill frequency, then keep everything above that in warm or cold storage."}},{"@type":"Question","name":"Do I need my own wallets if I use a crypto payment gateway?","acceptedAnswer":{"@type":"Answer","text":"Not always. A custodial gateway holds the keys and runs the wallets for you. You then depend on its security, so ask how it splits hot and cold funds and what happens to your balance if it is breached."}},{"@type":"Question","name":"Is MPC better than multisig?","acceptedAnswer":{"@type":"Answer","text":"Neither is better for every job. MPC is fast and works across blockchains, which suits hot and warm wallets. Multisig puts its approval rule on the blockchain, which suits cold reserves that move rarely."}}]}</script>
+<script type="application/ld+json" data-gen="breadcrumb">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://igamingcryptoinsights.github.io/"},{"@type":"ListItem","position":2,"name":"Crypto","item":"https://igamingcryptoinsights.github.io/crypto.html"},{"@type":"ListItem","position":3,"name":"Hot and cold wallets for crypto casinos","item":"https://igamingcryptoinsights.github.io/hot-wallet-vs-cold-wallet-crypto-casino.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="topbar"><div class="container">
+    <span><span class="badge-18">18+</span>Educational guides for industry professionals. Not gambling, legal or investment advice.</span>
+    <span class="tb-right"><a href="/glossary.html">Glossary</a> &nbsp;·&nbsp; <a href="https://github.com/igamingcryptoinsights/igamingcryptoinsights.github.io/issues">Suggest a topic</a></span>
+  </div></div>
+  <div class="container nav-row">
+    <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0e9f6e"/><path d="M18 44V20h6v24zM30 44V30h6v14zM42 44V24h6v20z" fill="#fff"/><circle cx="45" cy="15" r="5" fill="#f5b70a"/></svg><span>iGaming <b>&amp;</b> Crypto Insights</span></a>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main">
+      <ul class="menu">
+        <li><a href="/">Home</a></li>
+        <li class="has-mega">
+          <button type="button" aria-expanded="false" aria-controls="mega-guides">Guides <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+          <div class="mega" id="mega-guides"><div class="container mega-inner">
+            <div class="mega-col"><h4>Crypto payments</h4><ul><li><a class="mega-link" href="/hot-wallet-vs-cold-wallet-crypto-casino.html"><span class="mega-ico ico-crypto"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 8h4a2 2 0 010 4h-4m0 0h4.5a2 2 0 010 4H9.5M9.5 8v8M11 6.5V8m0 8v1.5"/></svg></span><div><strong>Hot and cold wallets for crypto casinos</strong><span>Wallet tiers, sizing formula and key control</span></div></a></li><li><a class="mega-link" href="/blockchain-confirmations-casino-deposits.html"><span class="mega-ico ico-crypto"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 8h4a2 2 0 010 4h-4m0 0h4.5a2 2 0 010 4H9.5M9.5 8v8M11 6.5V8m0 8v1.5"/></svg></span><div><strong>How many confirmations does a casino deposit need?</strong><span>Wait times and when to credit a player</span></div></a></li><li><a class="mega-link" href="/usdt-vs-usdc-for-igaming.html"><span class="mega-ico ico-crypto"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 8h4a2 2 0 010 4h-4m0 0h4.5a2 2 0 010 4H9.5M9.5 8v8M11 6.5V8m0 8v1.5"/></svg></span><div><strong>USDT vs USDC for iGaming operators</strong><span>Networks, MiCA, freeze risk and settlement</span></div></a></li></ul><a class="mega-all" href="/crypto.html">Crypto payments hub →</a></div>
+            <div class="mega-col"><h4>iGaming platforms &amp; SaaS</h4><ul><li><a class="mega-link" href="/casino-wagering-requirements-explained.html"><span class="mega-ico ico-saas"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><div><strong>Casino wagering requirements explained</strong><span>Bonus maths, game weighting and the UK cap</span></div></a></li><li><a class="mega-link" href="/igaming-affiliate-commission-models.html"><span class="mega-ico ico-saas"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><div><strong>CPA vs RevShare vs hybrid affiliate deals</strong><span>Affiliate deals, break-even and carryover</span></div></a></li><li><a class="mega-link" href="/player-account-management-pam-igaming.html"><span class="mega-ico ico-saas"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><div><strong>What is a PAM in iGaming?</strong><span>Player accounts, wallet, limits and migration</span></div></a></li></ul><a class="mega-all" href="/igaming-saas.html">iGaming SaaS hub →</a></div>
+            <div class="mega-col"><h4>Reference</h4><ul>
+              <li><a class="mega-link" href="/glossary.html"><span class="mega-ico ico-ref"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 016.5 2H20v17H6.5A2.5 2.5 0 004 21.5z"/><path d="M4 21.5A2.5 2.5 0 016.5 19H20v3H6.5"/></svg></span><div><strong>iGaming &amp; crypto glossary</strong><span>Plain definitions of the terms in contracts and integrations</span></div></a></li>
+              <li><a class="mega-link" href="/guides.html"><span class="mega-ico ico-ref"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg></span><div><strong>All guides</strong><span>Every guide on the site, grouped by topic</span></div></a></li>
+              <li><a class="mega-link" href="/about.html"><span class="mega-ico ico-ref"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg></span><div><strong>About &amp; editorial approach</strong><span>How the guides are researched and written</span></div></a></li>
+            </ul></div>
+            <a class="mega-feature" href="/igaming-metrics-ggr-ngr.html"><span class="kicker">Start here</span><strong>GGR, NGR and the metrics behind iGaming deals</strong><span>The numbers every platform fee and revenue share deal is built on.</span></a>
+          </div></div>
+        </li>
+        <li><a href="/crypto.html" aria-current="page">Crypto</a></li>
+        <li><a href="/igaming-saas.html">iGaming SaaS</a></li>
+        <li><a href="/glossary.html">Glossary</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li class="mobile-cta"><a href="/guides.html">Browse all guides</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta desktop-only" href="/guides.html">All guides</a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<div class="page-head"><div class="container">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/crypto.html">Crypto</a></li><li aria-current="page">Hot and cold wallets for crypto casinos</li></ol></nav>
+  <h1>Hot wallet vs cold wallet: how crypto casinos should store funds</h1>
+  <p class="lede"><!--lede-->A hot wallet is online and pays withdrawals automatically. A cold wallet keeps its keys offline and holds the reserve. A crypto casino needs both: enough in the hot wallet to pay players until the next refill, and everything else out of an attacker's reach. This guide shows how to size each one.<!--/lede--></p>
+  <div class="meta"><a class="pill pill-crypto" href="/crypto.html">Crypto</a><span>Published 24 December 2026</span><span>7 min read</span><span>By the iGaming &amp; Crypto Insights editorial team</span></div>
+</div></div>
+<div class="article-layout">
+<article class="prose"><!--prose-->
+  <h2 id="hot-warm-and-cold-wallets-compared">Hot, warm and cold wallets compared</h2>
+  <p>The three tiers differ in where the private keys live and how many people it takes to move money. A <a href="/glossary.html#hot-wallet">hot wallet</a> signs automatically from a connected server. A <a href="/glossary.html#cold-wallet">cold wallet</a> keeps its keys offline or behind several human approvals. A warm wallet sits between them: it needs approval, but a payment can still go out the same day.</p>
+  <figure>
+  <img src="/assets/img/wallet-tiers.svg" width="760" height="380" alt="Three wallet tiers at a crypto casino: a hot wallet that pays routine withdrawals automatically, a warm wallet that refills it with approval, and a cold wallet that holds the reserve" loading="eager">
+  <figcaption>Money moves down to cold storage by default and comes back up only with approval.</figcaption>
+  </figure>
+  <div class="table-scroll"><table>
+  <thead><tr><th></th><th>Hot wallet</th><th>Warm wallet</th><th>Cold wallet</th></tr></thead>
+  <tbody>
+  <tr><td>Job</td><td>Pays routine withdrawals</td><td>Refills the hot wallet, covers surges</td><td>Holds the reserve</td></tr>
+  <tr><td>Who signs</td><td>Software, within set limits</td><td>Two or more approvers</td><td>Several key holders in different places</td></tr>
+  <tr><td>Speed</td><td>Seconds to minutes</td><td>Same day</td><td>Hours to days, on purpose</td></tr>
+  <tr><td>What a server breach can reach</td><td>The whole balance</td><td>Nothing without approvals</td><td>Nothing</td></tr>
+  <tr><td>Typical contents</td><td>One or two days of payouts</td><td>A surge buffer</td><td>Everything else</td></tr>
+  </tbody></table></div>
+
+  <h2 id="why-the-hot-wallet-is-the-target">Why the hot wallet is the target</h2>
+  <p>A hot wallet has to be online and able to sign without a person watching, so whoever controls that server, or steals its key, can spend the balance. Three public incidents show what that costs.</p>
+  <p>In September 2023 attackers took about $41 million from Stake.com's hot wallets on Ethereum, BNB Smart Chain and Polygon. The FBI attributed the theft to North Korea's Lazarus Group. In September 2026 Duelbits went offline after its hot wallets were drained, with a co-founder putting the loss at around $7 million. Less than three weeks later Gamdom reported losing just over $3 million, while an on-chain researcher estimated about $4.2 million.</p>
+  <p>Press reports on Gamdom traced the breach to an unauthorised connection on an automation server. In the Stake and Duelbits cases, analysts suspected a compromised private key. Those are failures of key and server security, and auditing a casino's games would not have caught them.</p>
+  <p>TRM Labs counted 207 crypto hacks across all sectors in the first half of 2026, with about $972 million stolen. You can lower the odds of joining that list, but you can't bring them to zero. You can decide in advance how much a breach is able to take.</p>
+
+  <h2 id="how-much-should-a-casino-keep-in-its-hot-wallet">How much should a casino keep in its hot wallet?</h2>
+  <p>Keep enough to cover your busiest normal withdrawals until the next refill, plus a buffer. One published operator guide suggests one to two days of payouts. A simple way to size it is: <strong>peak daily withdrawals × days between refills × (1 + buffer)</strong>.</p>
+  <p>Say your busiest day in the past month saw 60,000 USDT of withdrawals and you want a 50% buffer. The refill schedule changes the answer a lot:</p>
+  <div class="table-scroll"><table>
+  <thead><tr><th>Refill schedule</th><th>Calculation</th><th>Hot wallet target</th></tr></thead>
+  <tbody>
+  <tr><td>Every 8 hours</td><td>60,000 × 1/3 × 1.5</td><td>30,000 USDT</td></tr>
+  <tr><td>Once a day</td><td>60,000 × 1 × 1.5</td><td>90,000 USDT</td></tr>
+  <tr><td>Weekdays only, so Friday covers three days</td><td>60,000 × 3 × 1.5</td><td>270,000 USDT</td></tr>
+  </tbody></table></div>
+  <p>Look at the last row. If nobody can approve a refill at the weekend, the hot wallet has to hold nine times as much as it would with refills every eight hours, and it holds the most at the time your team is least likely to notice a problem. Paying for weekend approvers is often cheaper than carrying that risk.</p>
+  <p>Run the sum for each coin and network separately. A full USDT wallet on Tron does nothing for a player withdrawing Bitcoin. Set a ceiling as well as a target, so that when deposits push the balance over it, the excess is swept to cold storage automatically.</p>
+
+  <h2 id="multisig-or-mpc-who-holds-the-keys">Multisig or MPC: who holds the keys?</h2>
+  <p>A single private key is a single point of failure for your warm and cold tiers. Two methods remove it.</p>
+  <p><strong>Multisig</strong> (multi-signature) needs several separate keys to approve a transaction, for example any three of five. The rule is enforced on the blockchain, where anyone can see it. It suits cold storage, where payments are rare and an audit trail matters.</p>
+  <p><strong>MPC</strong> (multi-party computation) splits signing power into shares held by different people or machines. They produce one ordinary signature together, and the full key never exists in one place. It works the same way across different blockchains and signs quickly, which suits hot and warm wallets.</p>
+  <p>Either way, the spread of the shares decides how much protection you get. Three keys held by three colleagues in one office, on laptops managed by one administrator, come close to being one key.</p>
+
+  <h2 id="withdrawal-rules-that-limit-the-damage">Withdrawal rules that limit the damage</h2>
+  <p>Wallet tiers cap the total loss. Payout rules slow an attacker down and catch ordinary fraud too. Set them inside the signing system, because a limit that exists only in the back office can be skipped by someone who reaches the wallet server directly.</p>
+  <ol>
+  <li>Cap each automatic withdrawal and send anything larger to manual review.</li>
+  <li>Cap the total the hot wallet can send per hour and per day, across all players.</li>
+  <li>Pause automatic payouts when outflows jump well above the normal pattern for that hour.</li>
+  <li>Screen the destination address before signing, as covered in our <a href="/crypto-casino-kyc-aml.html">KYC and AML guide</a>.</li>
+  <li>Add a waiting period when a player changes their password or withdrawal address.</li>
+  <li>Require two people to change any of the limits above.</li>
+  </ol>
+
+  <h2 id="two-jobs-teams-forget-gas-and-reconciliation">Two jobs teams forget: gas and reconciliation</h2>
+  <p>Sending a token costs a fee in the network's own coin. A hot wallet full of USDT on Tron still can't pay anyone if it has no TRX or energy to cover the transfer, and USDT on Ethereum needs ETH. Track the gas balance with its own alert. The same applies to sweeps: if every player has a separate deposit address, each sweep from those addresses costs a fee too.</p>
+  <p>Then compare your books with the blockchain every day. What you owe players should be covered by what you hold across all tiers, coin by coin. If the wallet total falls below player balances, you want to hear it from your own report before a player's withdrawal fails.</p>
+
+  <h2 id="if-the-hot-wallet-is-breached">If the hot wallet is breached</h2>
+  <p>Write the plan before you need it, and rehearse it. Someone on call must be able to stop all signing without waiting for a manager. After that, move what is left to a clean cold address, replace every key the affected server could reach, and send the thief's addresses to your blockchain analytics provider and the stablecoin issuers. Tether and Circle can freeze tokens at an address, a power we explain in <a href="/usdt-vs-usdc-for-igaming.html">USDT vs USDC</a>. Your licence may also set a deadline for telling the regulator.</p>
+
+  <div class="note"><strong>Our reading:</strong> refill frequency is the most underrated security setting in a crypto cashier. Moving from one refill a day to three cuts the money at risk by two thirds in the example above, and players notice no difference.</div>
+
+  <section class="faq">
+  <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+  <h3>What is the difference between a hot wallet and a cold wallet?</h3>
+  <p>A hot wallet is connected to the internet and can send crypto automatically. A cold wallet keeps its keys offline or behind several approvals, so it is slower to use and much harder to steal from.</p>
+  <h3>What percentage of funds should a crypto casino keep in cold storage?</h3>
+  <p>No standard percentage applies to every casino. Work out the hot wallet from peak withdrawals and refill frequency, then keep everything above that in warm or cold storage.</p>
+  <h3>Do I need my own wallets if I use a crypto payment gateway?</h3>
+  <p>Not always. A custodial gateway holds the keys and runs the wallets for you. You then depend on its security, so ask how it splits hot and cold funds and what happens to your balance if it is breached.</p>
+  <h3>Is MPC better than multisig?</h3>
+  <p>Neither is better for every job. MPC is fast and works across blockchains, which suits hot and warm wallets. Multisig puts its approval rule on the blockchain, which suits cold reserves that move rarely.</p>
+  </section>
+
+  <h2 id="related-guides">Related guides</h2>
+  <p>Wallets are one part of the cashier. See <a href="/crypto-payments-for-igaming.html">how crypto payments work for iGaming operators</a> for the choice between a gateway and your own wallets, and <a href="/blockchain-confirmations-casino-deposits.html">how many confirmations to wait for</a> before you credit a deposit.</p>
+
+  <h2 id="sources">Sources</h2>
+  <p class="sources">Stake.com theft: <a href="https://www.theblock.co/post/249805/fbi-says-north-korea-linked-lazarus-group-was-responsible-for-41-million-theft-on-stake" rel="nofollow">The Block on the FBI statement</a>. Duelbits and Gamdom: <a href="https://ambcrypto.com/following-duelbits-and-gamdom-what-recent-crypto-casino-hacks-reveal-about-hot-wallets/" rel="nofollow">AMBCrypto</a>. Hack totals: <a href="https://trmlabs.com/resources/blog/h1-2026-crypto-hacks-reach-record-high-as-losses-fall-below-usd-1-billion" rel="nofollow">TRM Labs, H1 2026</a>. Float of one to two days and warm reserves: <a href="https://track360.io/blog/crypto-casino-wallet-treasury-hot-cold-proof-of-reserves-operator-2026" rel="nofollow">Track360</a>. The sizing example is illustrative. Checked in December 2026.</p>
+<!--/prose--></article>
+<aside class="toc"><div class="toc-box"><h2>On this page</h2><ol><li><a href="#hot-warm-and-cold-wallets-compared">Hot, warm and cold wallets compared</a></li><li><a href="#why-the-hot-wallet-is-the-target">Why the hot wallet is the target</a></li><li><a href="#how-much-should-a-casino-keep-in-its-hot-wallet">How much should a casino keep in its hot wallet?</a></li><li><a href="#multisig-or-mpc-who-holds-the-keys">Multisig or MPC: who holds the keys?</a></li><li><a href="#withdrawal-rules-that-limit-the-damage">Withdrawal rules that limit the damage</a></li><li><a href="#two-jobs-teams-forget-gas-and-reconciliation">Two jobs teams forget: gas and reconciliation</a></li><li><a href="#if-the-hot-wallet-is-breached">If the hot wallet is breached</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#sources">Sources</a></li></ol></div><div class="toc-side"><strong>New to the jargon?</strong>Every term used on this site is defined in the <a href="/glossary.html">glossary →</a></div></aside>
+</div>
+<section class="related"><div class="container">
+  <div class="section-head"><div><span class="eyebrow">Keep reading</span><h2>Related guides</h2></div><a class="more" href="/guides.html">All guides →</a></div>
+  <div class="grid grid-3"><article class="card">
+      <div class="card-thumb thumb-crypto" aria-hidden="true">6 blocks</div>
+      <a class="pill pill-crypto" href="/crypto.html">Crypto</a>
+      <h3><a href="/blockchain-confirmations-casino-deposits.html">How many confirmations does a casino deposit need?</a></h3>
+      <p>Bitcoin, Ethereum, Tron and Solana compared: how long each takes to settle and when to credit a player.</p>
+      <div class="card-foot"><span>24 December 2026</span><span>6 min read</span></div>
+    </article><article class="card">
+      <div class="card-thumb thumb-crypto" aria-hidden="true">USDT·USDC</div>
+      <a class="pill pill-crypto" href="/crypto.html">Crypto</a>
+      <h3><a href="/usdt-vs-usdc-for-igaming.html">USDT vs USDC for iGaming operators</a></h3>
+      <p>Which stablecoin to accept: networks and fees, EU rules under MiCA, freeze risk and supplier settlement.</p>
+      <div class="card-foot"><span>21 December 2026</span><span>7 min read</span></div>
+    </article><article class="card">
+      <div class="card-thumb thumb-crypto" aria-hidden="true">KYC</div>
+      <a class="pill pill-crypto" href="/crypto.html">Crypto</a>
+      <h3><a href="/crypto-casino-kyc-aml.html">KYC and AML for crypto casinos</a></h3>
+      <p>When to verify players, how blockchain screening works, the travel rule and the red flags to watch.</p>
+      <div class="card-foot"><span>21 December 2026</span><span>6 min read</span></div>
+    </article></div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0e9f6e"/><path d="M18 44V20h6v24zM30 44V30h6v14zM42 44V24h6v20z" fill="#fff"/><circle cx="45" cy="15" r="5" fill="#f5b70a"/></svg><span>iGaming <b>&amp;</b> Crypto Insights</span></a>
+      <p>Independent, plain-English guides to iGaming platforms, crypto payments and the metrics operators and SaaS teams work with every day. No casino reviews, no rankings.</p>
+    </div>
+    <div><h3>Crypto payments</h3><ul><li><a href="/hot-wallet-vs-cold-wallet-crypto-casino.html">Hot and cold wallets for crypto casinos</a></li><li><a href="/blockchain-confirmations-casino-deposits.html">How many confirmations does a casino deposit need?</a></li><li><a href="/usdt-vs-usdc-for-igaming.html">USDT vs USDC for iGaming operators</a></li><li><a href="/crypto-casino-kyc-aml.html">KYC and AML for crypto casinos</a></li><li><a href="/crypto-payments-for-igaming.html">How crypto payments work for iGaming operators</a></li><li><a href="/provably-fair-explained.html">Provably fair games, explained step by step</a></li><li><a href="/crypto.html">All crypto guides →</a></li></ul></div>
+    <div><h3>iGaming SaaS</h3><ul><li><a href="/casino-wagering-requirements-explained.html">Casino wagering requirements explained</a></li><li><a href="/igaming-affiliate-commission-models.html">CPA vs RevShare vs hybrid affiliate deals</a></li><li><a href="/player-account-management-pam-igaming.html">What is a PAM in iGaming?</a></li><li><a href="/casino-game-aggregators-explained.html">Casino game aggregators explained</a></li><li><a href="/igaming-licences-compared.html">iGaming licences compared</a></li><li><a href="/igaming-platform-models.html">Turnkey, white label or self-build?</a></li><li><a href="/igaming-metrics-ggr-ngr.html">GGR, NGR and the metrics behind iGaming deals</a></li><li><a href="/igaming-saas.html">All iGaming SaaS guides →</a></li></ul></div>
+    <div><h3>Resources</h3><ul>
+      <li><a href="/guides.html">All guides</a></li>
+      <li><a href="/glossary.html">Glossary</a></li>
+      <li><a href="/about.html">About &amp; editorial approach</a></li>
+      <li><a href="https://github.com/igamingcryptoinsights/igamingcryptoinsights.github.io/issues">Suggest a topic or correction</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-rg"><div class="container">
+    <span class="badge-18-lg">18+</span>
+    <p>Educational content only, not legal, financial or investment advice. Gambling is restricted or illegal in many places: check the law where you live and operate. If gambling stops being fun, free and confidential help is available from <a href="https://www.begambleaware.org/">BeGambleAware</a> and <a href="https://www.gamblingtherapy.org/">Gambling Therapy</a>.</p>
+  </div></div>
+  <div class="footer-bottom"><div class="container">
+    <span>© 2026 iGaming &amp; Crypto Insights. All rights reserved.</span>
+    <nav aria-label="Footer"><a href="/about.html">About</a><a href="/glossary.html">Glossary</a><a href="/guides.html">All guides</a><a href="/sitemap.xml">Sitemap</a></nav>
+  </div></div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

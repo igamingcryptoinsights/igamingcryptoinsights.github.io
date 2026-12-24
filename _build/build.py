@@ -16,7 +16,7 @@ SITE = "https://igamingcryptoinsights.github.io"
 NAME = "iGaming &amp; Crypto Insights"
 NAME_TXT = "iGaming & Crypto Insights"
 REPO = "https://github.com/igamingcryptoinsights/igamingcryptoinsights.github.io"
-TODAY = "2026-12-21"
+TODAY = "2026-12-24"
 
 def _svg(d):
     return f'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
@@ -35,6 +35,21 @@ CATS = {
 
 # slug, card title, short description, category, published, thumb label, menu blurb
 GUIDES = [
+    ("hot-wallet-vs-cold-wallet-crypto-casino", "Hot and cold wallets for crypto casinos",
+     "How much to keep online, how to split the keys, and the payout rules that limit what a hack can take.", "crypto", "2026-12-24", "Hot·Cold",
+     "Wallet tiers, sizing formula and key control"),
+    ("blockchain-confirmations-casino-deposits", "How many confirmations does a casino deposit need?",
+     "Bitcoin, Ethereum, Tron and Solana compared: how long each takes to settle and when to credit a player.", "crypto", "2026-12-24", "6 blocks",
+     "Wait times and when to credit a player"),
+    ("casino-wagering-requirements-explained", "Casino wagering requirements explained",
+     "How wagering is calculated, the UK's 10x cap, and a simulation of what a bonus really costs an operator.", "saas", "2026-12-24", "30x",
+     "Bonus maths, game weighting and the UK cap"),
+    ("igaming-affiliate-commission-models", "CPA vs RevShare vs hybrid affiliate deals",
+     "What each affiliate deal costs an operator, how negative carryover works, and the terms to check first.", "saas", "2026-12-24", "CPA",
+     "Affiliate deals, break-even and carryover"),
+    ("player-account-management-pam-igaming", "What is a PAM in iGaming?",
+     "The system behind every login, bet and payout: its modules, compliance role and how to change supplier.", "saas", "2026-12-24", "PAM",
+     "Player accounts, wallet, limits and migration"),
     ("usdt-vs-usdc-for-igaming", "USDT vs USDC for iGaming operators",
      "Which stablecoin to accept: networks and fees, EU rules under MiCA, freeze risk and supplier settlement.", "crypto", "2026-12-21", "USDT·USDC",
      "Networks, MiCA, freeze risk and settlement"),
@@ -66,11 +81,11 @@ PAGES = {  # non-guide content pages that get the article layout
 }
 
 GLOSSARY_KEYS = {
-    "crypto": [("confirmation", "Blockchain confirmation"), ("cold-wallet", "Cold wallet"), ("hot-wallet", "Hot wallet"),
+    "crypto": [("confirmation", "Blockchain confirmation"), ("finality", "Finality"), ("cold-wallet", "Cold wallet"), ("hot-wallet", "Hot wallet"), ("multisig", "Multisig"), ("mpc", "MPC"),
                ("stablecoin", "Stablecoin"), ("trc-20", "TRC-20"), ("erc-20", "ERC-20"), ("travel-rule", "Travel rule"),
                ("provably-fair", "Provably fair"), ("kyc", "KYC"), ("blockchain-analytics", "Blockchain analytics"), ("source-of-funds", "Source of funds"), ("mica", "MiCA")],
     "saas": [("aggregator", "Aggregator"), ("pam", "PAM"), ("back-office", "Back office"), ("turnkey", "Turnkey platform"),
-             ("white-label", "White label"), ("ggr", "GGR"), ("ngr", "NGR"), ("revenue-share", "Revenue share"),
+             ("white-label", "White label"), ("ggr", "GGR"), ("ngr", "NGR"), ("revenue-share", "Revenue share"), ("cpa", "CPA"), ("negative-carryover", "Negative carryover"), ("wagering-requirement", "Wagering requirement"),
              ("rtp", "RTP"), ("rng", "RNG"), ("rgs", "RGS"), ("seamless-wallet", "Seamless wallet"), ("volatility", "Volatility")],
 }
 
@@ -402,9 +417,9 @@ def build_home():
 }}
 </script>'''
     az = "".join(f'<a href="/glossary.html#{k}">{L}</a>' for L, k in [
-        ("A", "aggregator"), ("B", "back-office"), ("C", "cold-wallet"), ("E", "erc-20"), ("G", "ggr"), ("H", "hot-wallet"),
-        ("K", "kyc"), ("M", "mica"), ("N", "ngr"), ("P", "pam"), ("R", "revenue-share"), ("S", "stablecoin"), ("T", "travel-rule"),
-        ("V", "volatility"), ("W", "white-label")])
+        ("A", "aggregator"), ("B", "back-office"), ("C", "cold-wallet"), ("E", "erc-20"), ("F", "finality"), ("G", "ggr"), ("H", "hot-wallet"),
+        ("K", "kyc"), ("M", "mica"), ("N", "negative-carryover"), ("P", "pam"), ("R", "revenue-share"), ("S", "stablecoin"), ("T", "travel-rule"),
+        ("V", "volatility"), ("W", "wagering-requirement")])
     out = f'''{head(custom)}
 {header("home")}
 <main id="main">
@@ -477,7 +492,7 @@ HUBS = {
         "desc": "Guides to crypto deposits, withdrawals, stablecoins, blockchain networks and provably fair games for online casino and sportsbook operators.",
         "lede": "Crypto changes how money moves through an online casino or sportsbook. Deposits settle on public blockchains, balances can sit in stablecoins, and some games let players check each result themselves. These guides cover the mechanics and the trade-offs behind each choice.",
         "body": [
-            ("What this hub covers", "The guides here follow a player's money and a game's result from end to end. The payments guide walks through the cashier: how deposit addresses are issued, how many confirmations to wait for, when to convert to fiat, and how hot and cold wallets split the job of paying out. The <a href=\"/usdt-vs-usdc-for-igaming.html\">USDT vs USDC guide</a> helps you choose stablecoins and networks, and the <a href=\"/crypto-casino-kyc-aml.html\">KYC and AML guide</a> covers player checks and deposit screening. The provably fair guide explains how seed pairs and hashes let a player check that a result was fixed before the bet, and where that guarantee stops."),
+            ("What this hub covers", "The guides here follow a player's money and a game's result from end to end. The payments guide walks through the cashier: how deposit addresses are issued, how many confirmations to wait for, when to convert to fiat, and how hot and cold wallets split the job of paying out. The <a href=\"/usdt-vs-usdc-for-igaming.html\">USDT vs USDC guide</a> helps you choose stablecoins and networks, and the <a href=\"/crypto-casino-kyc-aml.html\">KYC and AML guide</a> covers player checks and deposit screening. The provably fair guide explains how seed pairs and hashes let a player check that a result was fixed before the bet, and where that guarantee stops. Two newer guides go deeper on the cashier: <a href=\"/blockchain-confirmations-casino-deposits.html\">how many confirmations a deposit needs</a> and <a href=\"/hot-wallet-vs-cold-wallet-crypto-casino.html\">how to split funds between hot and cold wallets</a>."),
             ("Where to start", "If you are deciding whether to add crypto to a cashier, start with <a href=\"/crypto-payments-for-igaming.html\">how crypto payments work for iGaming operators</a>, because custody and network choices shape every later decision. If you already run crypto balances and want to offer verifiable games, go to <a href=\"/provably-fair-explained.html\">provably fair games, explained</a>."),
             ("Compliance still applies", "Accepting crypto does not remove know-your-customer or anti-money-laundering duties, and some licensing authorities do not allow it at all. Treat these guides as background for a conversation with your licensing authority and legal adviser, not as a substitute for one."),
         ],
@@ -488,7 +503,7 @@ HUBS = {
         "desc": "Guides to iGaming platform models (turnkey, white label, self-build) and the GGR, NGR and player metrics that platform fees and revenue share deals are built on.",
         "lede": "Most online casinos and sportsbooks run on software they license rather than build. These guides explain the platform models on offer, what each one leaves you responsible for, and the revenue metrics that every supplier deal is priced on.",
         "body": [
-            ("What this hub covers", "Two questions come up in almost every platform conversation: who holds the licence and controls the product, and what the supplier takes in return. The platform models guide compares white label, turnkey and self-build on licence, control, speed and cost. The <a href=\"/igaming-licences-compared.html\">licence comparison</a> sets Curaçao, Malta, the Isle of Man and Anjouan side by side, and <a href=\"/casino-game-aggregators-explained.html\">casino game aggregators explained</a> shows how games reach your lobby. The metrics guide explains GGR, NGR, hold, RTP and the player numbers that revenue share terms, affiliate deals and investor reports are calculated from."),
+            ("What this hub covers", "Two questions come up in almost every platform conversation: who holds the licence and controls the product, and what the supplier takes in return. The platform models guide compares white label, turnkey and self-build on licence, control, speed and cost. The <a href=\"/igaming-licences-compared.html\">licence comparison</a> sets Curaçao, Malta, the Isle of Man and Anjouan side by side, and <a href=\"/casino-game-aggregators-explained.html\">casino game aggregators explained</a> shows how games reach your lobby. The metrics guide explains GGR, NGR, hold, RTP and the player numbers that revenue share terms, affiliate deals and investor reports are calculated from. For day-to-day operations, read <a href=\"/player-account-management-pam-igaming.html\">what a PAM does</a>, <a href=\"/casino-wagering-requirements-explained.html\">what a bonus really costs</a> and <a href=\"/igaming-affiliate-commission-models.html\">how affiliate deals compare</a>."),
             ("Where to start", "If you are choosing how to launch, read <a href=\"/igaming-platform-models.html\">turnkey, white label or self-build?</a> first. If you are comparing supplier proposals, read <a href=\"/igaming-metrics-ggr-ngr.html\">GGR, NGR and the metrics behind iGaming deals</a> before you compare percentages, because a share of GGR and a share of NGR can be very different amounts of money."),
             ("Reading supplier terms", "Percentages in a proposal only mean something once you know the base they apply to, which deductions come off first, and whether minimum fees apply in quiet months. The glossary entries below are a quick way to check terms as you read a contract."),
         ],
@@ -598,7 +613,7 @@ def build_404():
 def build_sitemap():
     urls = [("", TODAY, "1.0"), ("guides.html", TODAY, "0.9"), ("crypto.html", TODAY, "0.8"), ("igaming-saas.html", TODAY, "0.8")]
     urls += [(f"{s[0]}.html", s[4], "0.8") for s in GUIDES]
-    urls += [("glossary.html", "2026-12-18", "0.7"), ("about.html", "2026-12-18", "0.4")]
+    urls += [("glossary.html", TODAY, "0.7"), ("about.html", "2026-12-18", "0.4")]
     body = "\n".join(f"  <url>\n    <loc>{SITE}/{u}</loc>\n    <lastmod>{d}</lastmod>\n    <priority>{p}</priority>\n  </url>" for u, d, p in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n')
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /_build/\n\nSitemap: {SITE}/sitemap.xml\n")
