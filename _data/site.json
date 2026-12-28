@@ -1,0 +1,216 @@
+{
+  "guides": [
+    {
+      "slug": "hot-wallet-vs-cold-wallet-crypto-casino",
+      "title": "Hot and cold wallets for crypto casinos",
+      "summary": "How much to keep online, how to split the keys, and the payout rules that limit what a hack can take.",
+      "category": "crypto",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "thumb": "Hot·Cold",
+      "blurb": "Wallet tiers, sizing formula and key control",
+      "related": [
+        "blockchain-confirmations-casino-deposits",
+        "crypto-payments-for-igaming",
+        "crypto-casino-kyc-aml"
+      ]
+    },
+    {
+      "slug": "blockchain-confirmations-casino-deposits",
+      "title": "How many confirmations does a casino deposit need?",
+      "summary": "Bitcoin, Ethereum, Tron and Solana compared: how long each takes to settle and when to credit a player.",
+      "category": "crypto",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "thumb": "6 blocks",
+      "blurb": "Wait times and when to credit a player",
+      "related": [
+        "hot-wallet-vs-cold-wallet-crypto-casino",
+        "usdt-vs-usdc-for-igaming",
+        "crypto-payments-for-igaming"
+      ]
+    },
+    {
+      "slug": "casino-wagering-requirements-explained",
+      "title": "Casino wagering requirements explained",
+      "summary": "How wagering is calculated, the UK's 10x cap, and a simulation of what a bonus really costs an operator.",
+      "category": "saas",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "thumb": "30x",
+      "blurb": "Bonus maths, game weighting and the UK cap",
+      "related": [
+        "igaming-affiliate-commission-models",
+        "igaming-metrics-ggr-ngr",
+        "player-account-management-pam-igaming"
+      ]
+    },
+    {
+      "slug": "igaming-affiliate-commission-models",
+      "title": "CPA vs RevShare vs hybrid affiliate deals",
+      "summary": "What each affiliate deal costs an operator, how negative carryover works, and the terms to check first.",
+      "category": "saas",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "thumb": "CPA",
+      "blurb": "Affiliate deals, break-even and carryover",
+      "related": [
+        "igaming-metrics-ggr-ngr",
+        "casino-wagering-requirements-explained",
+        "igaming-platform-models"
+      ]
+    },
+    {
+      "slug": "player-account-management-pam-igaming",
+      "title": "What is a PAM in iGaming?",
+      "summary": "The system behind every login, bet and payout: its modules, compliance role and how to change supplier.",
+      "category": "saas",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "thumb": "PAM",
+      "blurb": "Player accounts, wallet, limits and migration",
+      "related": [
+        "igaming-platform-models",
+        "casino-game-aggregators-explained",
+        "casino-wagering-requirements-explained"
+      ]
+    },
+    {
+      "slug": "usdt-vs-usdc-for-igaming",
+      "title": "USDT vs USDC for iGaming operators",
+      "summary": "Which stablecoin to accept: networks and fees, EU rules under MiCA, freeze risk and supplier settlement.",
+      "category": "crypto",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "thumb": "USDT·USDC",
+      "blurb": "Networks, MiCA, freeze risk and settlement",
+      "related": [
+        "crypto-payments-for-igaming",
+        "blockchain-confirmations-casino-deposits",
+        "igaming-licences-compared"
+      ]
+    },
+    {
+      "slug": "crypto-casino-kyc-aml",
+      "title": "KYC and AML for crypto casinos",
+      "summary": "When to verify players, how blockchain screening works, the travel rule and the red flags to watch.",
+      "category": "crypto",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "thumb": "KYC",
+      "blurb": "Player checks, deposit screening, travel rule",
+      "related": [
+        "igaming-licences-compared",
+        "player-account-management-pam-igaming",
+        "hot-wallet-vs-cold-wallet-crypto-casino"
+      ]
+    },
+    {
+      "slug": "casino-game-aggregators-explained",
+      "title": "Casino game aggregators explained",
+      "summary": "How one integration brings you thousands of games: studios, RGS, seamless wallets, fees and pitfalls.",
+      "category": "saas",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "thumb": "API",
+      "blurb": "RGS, seamless wallets and aggregator fees",
+      "related": [
+        "provably-fair-explained",
+        "player-account-management-pam-igaming",
+        "igaming-metrics-ggr-ngr"
+      ]
+    },
+    {
+      "slug": "igaming-licences-compared",
+      "title": "iGaming licences compared",
+      "summary": "Curaçao, Malta, Isle of Man and Anjouan side by side: regulator fees, timelines, crypto rules and acceptance.",
+      "category": "saas",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "thumb": "Licence",
+      "blurb": "Curaçao, Malta, Isle of Man, Anjouan",
+      "related": [
+        "igaming-platform-models",
+        "crypto-casino-kyc-aml",
+        "igaming-affiliate-commission-models"
+      ]
+    },
+    {
+      "slug": "crypto-payments-for-igaming",
+      "title": "How crypto payments work for iGaming operators",
+      "summary": "Wallets, gateways, stablecoins, network fees, confirmations and the compliance work that still applies.",
+      "category": "crypto",
+      "published": "2026-12-18",
+      "updated": "2026-12-28",
+      "thumb": "USDT",
+      "blurb": "Gateways, wallets, stablecoins and compliance",
+      "related": [
+        "crypto-casino-kyc-aml",
+        "usdt-vs-usdc-for-igaming",
+        "provably-fair-explained"
+      ]
+    },
+    {
+      "slug": "provably-fair-explained",
+      "title": "Provably fair games, explained step by step",
+      "summary": "How server seeds, client seeds and hashes let a player check a result, and what the method cannot prove.",
+      "category": "crypto",
+      "published": "2026-12-18",
+      "updated": "2026-12-28",
+      "thumb": "#hash",
+      "blurb": "Seeds, hashes and how players verify results",
+      "related": [
+        "provably-fair-verifier",
+        "casino-game-aggregators-explained",
+        "crypto-casino-kyc-aml"
+      ]
+    },
+    {
+      "slug": "igaming-platform-models",
+      "title": "Turnkey, white label or self-build?",
+      "summary": "The three ways to launch an online casino or sportsbook, compared on licence, control, speed and cost.",
+      "category": "saas",
+      "published": "2026-12-18",
+      "updated": "2026-12-28",
+      "thumb": "3 models",
+      "blurb": "Platform models compared on licence, control and cost",
+      "related": [
+        "igaming-licences-compared",
+        "player-account-management-pam-igaming",
+        "igaming-metrics-ggr-ngr"
+      ]
+    },
+    {
+      "slug": "igaming-metrics-ggr-ngr",
+      "title": "GGR, NGR and the metrics behind iGaming deals",
+      "summary": "The revenue and player metrics that platform fees, affiliate deals and investor reports are built on.",
+      "category": "saas",
+      "published": "2026-12-18",
+      "updated": "2026-12-28",
+      "thumb": "GGR",
+      "blurb": "The numbers revenue share deals are priced on",
+      "related": [
+        "igaming-affiliate-commission-models",
+        "igaming-platform-models",
+        "casino-wagering-requirements-explained"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "slug": "provably-fair-verifier",
+      "title": "Provably fair verifier",
+      "summary": "Check a revealed server seed, then replay hi-lo cards or a case opening in your browser.",
+      "category": "crypto",
+      "published": "2026-12-28",
+      "updated": "2026-12-28",
+      "thumb": "Verify",
+      "blurb": "Check hi-lo and case opening results",
+      "related": [
+        "provably-fair-explained",
+        "casino-game-aggregators-explained",
+        "crypto-payments-for-igaming"
+      ]
+    }
+  ]
+}

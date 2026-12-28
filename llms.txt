@@ -1,0 +1,28 @@
+# iGaming & Crypto Insights
+
+> Plain-English guides to iGaming platforms, crypto payments and the metrics operators and SaaS teams use. No casino reviews or rankings. Educational content only.
+
+## Crypto payments
+
+- [Hot and cold wallets for crypto casinos](https://igamingcryptoinsights.github.io/hot-wallet-vs-cold-wallet-crypto-casino.html): How much to keep online, how to split the keys, and the payout rules that limit what a hack can take.
+- [How many confirmations does a casino deposit need?](https://igamingcryptoinsights.github.io/blockchain-confirmations-casino-deposits.html): Bitcoin, Ethereum, Tron and Solana compared: how long each takes to settle and when to credit a player.
+- [USDT vs USDC for iGaming operators](https://igamingcryptoinsights.github.io/usdt-vs-usdc-for-igaming.html): Which stablecoin to accept: networks and fees, EU rules under MiCA, freeze risk and supplier settlement.
+- [KYC and AML for crypto casinos](https://igamingcryptoinsights.github.io/crypto-casino-kyc-aml.html): When to verify players, how blockchain screening works, the travel rule and the red flags to watch.
+- [How crypto payments work for iGaming operators](https://igamingcryptoinsights.github.io/crypto-payments-for-igaming.html): Wallets, gateways, stablecoins, network fees, confirmations and the compliance work that still applies.
+- [Provably fair games, explained step by step](https://igamingcryptoinsights.github.io/provably-fair-explained.html): How server seeds, client seeds and hashes let a player check a result, and what the method cannot prove.
+
+## iGaming platforms & SaaS
+
+- [Casino wagering requirements explained](https://igamingcryptoinsights.github.io/casino-wagering-requirements-explained.html): How wagering is calculated, the UK's 10x cap, and a simulation of what a bonus really costs an operator.
+- [CPA vs RevShare vs hybrid affiliate deals](https://igamingcryptoinsights.github.io/igaming-affiliate-commission-models.html): What each affiliate deal costs an operator, how negative carryover works, and the terms to check first.
+- [What is a PAM in iGaming?](https://igamingcryptoinsights.github.io/player-account-management-pam-igaming.html): The system behind every login, bet and payout: its modules, compliance role and how to change supplier.
+- [Casino game aggregators explained](https://igamingcryptoinsights.github.io/casino-game-aggregators-explained.html): How one integration brings you thousands of games: studios, RGS, seamless wallets, fees and pitfalls.
+- [iGaming licences compared](https://igamingcryptoinsights.github.io/igaming-licences-compared.html): Curaçao, Malta, Isle of Man and Anjouan side by side: regulator fees, timelines, crypto rules and acceptance.
+- [Turnkey, white label or self-build?](https://igamingcryptoinsights.github.io/igaming-platform-models.html): The three ways to launch an online casino or sportsbook, compared on licence, control, speed and cost.
+- [GGR, NGR and the metrics behind iGaming deals](https://igamingcryptoinsights.github.io/igaming-metrics-ggr-ngr.html): The revenue and player metrics that platform fees, affiliate deals and investor reports are built on.
+
+## Tools and reference
+
+- [Provably fair verifier](https://igamingcryptoinsights.github.io/provably-fair-verifier.html): Check a revealed server seed, then replay hi-lo cards or a case opening in your browser.
+- [Glossary](https://igamingcryptoinsights.github.io/glossary.html): Definitions of iGaming and crypto payment terms.
+- [About](https://igamingcryptoinsights.github.io/about.html): How the guides are written and how to report an error.

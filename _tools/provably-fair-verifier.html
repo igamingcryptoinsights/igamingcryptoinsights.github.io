@@ -1,0 +1,232 @@
+---
+layout: null
+permalink: /provably-fair-verifier.html
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<meta name="google-site-verification" content="XtDfPVoqamtLizllmKS9AjjZ2Bo2gI86KVIZeBtXQ_c">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/site.css">
+<!--head-->
+<title>Provably Fair Verifier: Hi-Lo and Case Opening</title>
+<meta name="description" content="Free provably fair verifier. Check a revealed server seed against its hash, then replay hi-lo cards or a case opening result in your browser.">
+<link rel="canonical" href="https://igamingcryptoinsights.github.io/provably-fair-verifier.html">
+<meta property="og:site_name" content="iGaming &amp; Crypto Insights">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Provably fair verifier for hi-lo and case opening">
+<meta property="og:description" content="Free provably fair verifier. Check a revealed server seed against its hash, then replay hi-lo cards or a case opening result in your browser.">
+<meta property="og:url" content="https://igamingcryptoinsights.github.io/provably-fair-verifier.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://igamingcryptoinsights.github.io/assets/img/og/provably-fair-verifier.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<script type="application/ld+json" data-gen="page">{"@context": "https://schema.org", "url": "https://igamingcryptoinsights.github.io/provably-fair-verifier.html", "description": "Free provably fair verifier. Check a revealed server seed against its hash, then replay hi-lo cards or a case opening result in your browser.", "inLanguage": "en", "isPartOf": {"@id": "https://igamingcryptoinsights.github.io/#website"}, "publisher": {"@type": "Organization", "@id": "https://igamingcryptoinsights.github.io/#org", "name": "iGaming & Crypto Insights", "url": "https://igamingcryptoinsights.github.io/", "logo": {"@type": "ImageObject", "url": "https://igamingcryptoinsights.github.io/assets/img/logo.png", "width": 512, "height": 512}}, "@type": "WebApplication", "name": "Provably fair verifier for hi-lo and case opening", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "image": "https://igamingcryptoinsights.github.io/assets/img/og/provably-fair-verifier.png", "datePublished": "2026-12-28", "dateModified": "2026-12-28"}</script>
+<!--/head-->
+<script type="application/ld+json" data-gen="faq">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is it safe to paste my server seed here?","acceptedAnswer":{"@type":"Answer","text":"Yes, if it has already been revealed. A revealed server seed is retired and can't affect future bets. The verifier runs in your browser and sends nothing to a server."}},{"@type":"Question","name":"Can this tool predict the next card or case?","acceptedAnswer":{"@type":"Answer","text":"No. The active server seed is secret until you rotate it, and its hash can't be reversed to find it. You can only check bets made with a seed that has been revealed."}},{"@type":"Question","name":"Does it work for every provably fair site?","acceptedAnswer":{"@type":"Answer","text":"No. It covers HMAC-SHA-256 and HMAC-SHA-512 with three common ways of joining the client seed and nonce. If a site publishes a different formula, use that formula to check your result."}},{"@type":"Question","name":"Why does the order of items in a case matter?","acceptedAnswer":{"@type":"Answer","text":"Each item owns a block of ticket numbers, and the blocks follow the order of the list. Changing the order moves the blocks, so the same ticket would point to a different item."}}]}</script>
+<script type="application/ld+json" data-gen="breadcrumb">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://igamingcryptoinsights.github.io/"},{"@type":"ListItem","position":2,"name":"Crypto","item":"https://igamingcryptoinsights.github.io/crypto.html"},{"@type":"ListItem","position":3,"name":"Provably fair verifier","item":"https://igamingcryptoinsights.github.io/provably-fair-verifier.html"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="topbar"><div class="container">
+    <span><span class="badge-18">18+</span>Educational guides for industry professionals. Not gambling, legal or investment advice.</span>
+    <span class="tb-right"><a href="/glossary.html">Glossary</a> &nbsp;·&nbsp; <a href="https://github.com/igamingcryptoinsights/igamingcryptoinsights.github.io/issues">Suggest a topic</a></span>
+  </div></div>
+  <div class="container nav-row">
+    <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0e9f6e"/><path d="M18 44V20h6v24zM30 44V30h6v14zM42 44V24h6v20z" fill="#fff"/><circle cx="45" cy="15" r="5" fill="#f5b70a"/></svg><span>iGaming <b>&amp;</b> Crypto Insights</span></a>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main">
+      <ul class="menu">
+        <li><a href="/">Home</a></li>
+        <li class="has-mega">
+          <button type="button" aria-expanded="false" aria-controls="mega-guides">Guides <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+          <div class="mega" id="mega-guides"><div class="container mega-inner">
+            <div class="mega-col"><p class="menu-title">Crypto payments</p><ul><li><a class="mega-link" href="/hot-wallet-vs-cold-wallet-crypto-casino.html"><span class="mega-ico ico-crypto"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 8h4a2 2 0 010 4h-4m0 0h4.5a2 2 0 010 4H9.5M9.5 8v8M11 6.5V8m0 8v1.5"/></svg></span><div><strong>Hot and cold wallets for crypto casinos</strong><span>Wallet tiers, sizing formula and key control</span></div></a></li><li><a class="mega-link" href="/blockchain-confirmations-casino-deposits.html"><span class="mega-ico ico-crypto"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 8h4a2 2 0 010 4h-4m0 0h4.5a2 2 0 010 4H9.5M9.5 8v8M11 6.5V8m0 8v1.5"/></svg></span><div><strong>How many confirmations does a casino deposit need?</strong><span>Wait times and when to credit a player</span></div></a></li><li><a class="mega-link" href="/usdt-vs-usdc-for-igaming.html"><span class="mega-ico ico-crypto"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 8h4a2 2 0 010 4h-4m0 0h4.5a2 2 0 010 4H9.5M9.5 8v8M11 6.5V8m0 8v1.5"/></svg></span><div><strong>USDT vs USDC for iGaming operators</strong><span>Networks, MiCA, freeze risk and settlement</span></div></a></li></ul><a class="mega-all" href="/crypto.html">Crypto payments hub →</a></div>
+            <div class="mega-col"><p class="menu-title">iGaming platforms &amp; SaaS</p><ul><li><a class="mega-link" href="/casino-wagering-requirements-explained.html"><span class="mega-ico ico-saas"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><div><strong>Casino wagering requirements explained</strong><span>Bonus maths, game weighting and the UK cap</span></div></a></li><li><a class="mega-link" href="/igaming-affiliate-commission-models.html"><span class="mega-ico ico-saas"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><div><strong>CPA vs RevShare vs hybrid affiliate deals</strong><span>Affiliate deals, break-even and carryover</span></div></a></li><li><a class="mega-link" href="/player-account-management-pam-igaming.html"><span class="mega-ico ico-saas"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><div><strong>What is a PAM in iGaming?</strong><span>Player accounts, wallet, limits and migration</span></div></a></li></ul><a class="mega-all" href="/igaming-saas.html">iGaming SaaS hub →</a></div>
+            <div class="mega-col"><p class="menu-title">Reference</p><ul>
+              <li><a class="mega-link" href="/glossary.html"><span class="mega-ico ico-ref"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 016.5 2H20v17H6.5A2.5 2.5 0 004 21.5z"/><path d="M4 21.5A2.5 2.5 0 016.5 19H20v3H6.5"/></svg></span><div><strong>iGaming &amp; crypto glossary</strong><span>Plain definitions of the terms in contracts and integrations</span></div></a></li>
+              <li><a class="mega-link" href="/provably-fair-verifier.html"><span class="mega-ico ico-ref"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><div><strong>Provably fair verifier</strong><span>Check hi-lo and case opening results</span></div></a></li>
+              <li><a class="mega-link" href="/guides.html"><span class="mega-ico ico-ref"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg></span><div><strong>All guides</strong><span>Every guide on the site, grouped by topic</span></div></a></li>
+              <li><a class="mega-link" href="/about.html"><span class="mega-ico ico-ref"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg></span><div><strong>About &amp; editorial approach</strong><span>How the guides are researched and written</span></div></a></li>
+            </ul></div>
+            <a class="mega-feature" href="/igaming-metrics-ggr-ngr.html"><span class="kicker">Start here</span><strong>GGR, NGR and the metrics behind iGaming deals</strong><span>The numbers every platform fee and revenue share deal is built on.</span></a>
+          </div></div>
+        </li>
+        <li><a href="/crypto.html" aria-current="page">Crypto</a></li>
+        <li><a href="/igaming-saas.html">iGaming SaaS</a></li>
+        <li><a href="/glossary.html">Glossary</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li class="mobile-cta"><a href="/guides.html">Browse all guides</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta desktop-only" href="/guides.html">All guides</a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<div class="page-head"><div class="container">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/crypto.html">Crypto</a></li><li aria-current="page">Provably fair verifier</li></ol></nav>
+  <h1>Provably fair verifier for hi-lo and case opening</h1>
+  <p class="lede"><!--lede-->Paste the revealed server seed, your client seed and the nonce. This provably fair verifier checks the seed against the hash you were shown before betting, then works out the hi-lo cards or the case item for that round. It runs in your browser, so your seeds stay on your device.<!--/lede--></p>
+  <div class="meta"><a class="pill pill-crypto" href="/crypto.html">Crypto</a><span>Published <time datetime="2026-12-28">28 December 2026</time></span><span>5 min read</span><span>By the <a href="/about.html">iGaming &amp; Crypto Insights editorial team</a></span></div>
+</div></div>
+<div class="article-layout tool-layout">
+<article class="prose"><!--prose-->
+
+  <form id="vf-form" class="vf" autocomplete="off">
+    <h2 id="verify-a-result">Verify a result</h2>
+    <p class="vf-help">The form is filled with a demo round. Press Verify to see how it works, then replace the values with your own.</p>
+    <label class="vf-wide">Revealed server seed
+      <input name="serverSeed" type="text" spellcheck="false" required value="e26c62c4e09824acd93b32810cbb8991847cdd05897823a4c9094ebdb7f7ddd7"></label>
+    <label class="vf-wide">Server seed hash shown before the bet
+      <input name="shownHash" type="text" spellcheck="false" value="e69b9b32a4da1fd98a0514823fcb7bc29731e8a32630ed29d1fb06efa7a8c730"></label>
+    <label>Client seed
+      <input name="clientSeed" type="text" spellcheck="false" required value="my-client-seed"></label>
+    <label>Nonce
+      <input name="nonce" type="text" inputmode="numeric" required value="1"></label>
+    <label>Game
+      <select name="game"><option value="hilo">Hi-lo cards</option><option value="case">Case opening</option></select></label>
+    <label data-game="hilo">Cards to draw
+      <input name="cards" type="number" min="1" max="52" value="5"></label>
+    <label data-game="hilo">Ace counts as
+      <select name="ace"><option value="high">High</option><option value="low">Low</option></select></label>
+    <label data-game="case" hidden>Ticket range
+      <select name="tickets"><option value="10000">1 to 10,000</option><option value="100000" selected>1 to 100,000</option><option value="1000000">1 to 1,000,000</option><option value="100000000">1 to 100,000,000</option></select></label>
+    <label data-game="case" class="vf-wide" hidden>Items and chances, one per line, in the site's order
+      <textarea name="items" rows="5" spellcheck="false">Common, 80
+Uncommon, 15
+Rare, 4.5
+Legendary, 0.5</textarea></label>
+    <details class="vf-wide"><summary>Formula settings</summary>
+      <div class="vf-grid">
+        <label>Message format
+          <select name="format"><option value="client:nonce:round">client:nonce:round</option><option value="client:nonce">client:nonce</option><option value="client-nonce">client-nonce</option></select></label>
+        <label>HMAC
+          <select name="hash"><option value="SHA-256">HMAC-SHA-256</option><option value="SHA-512">HMAC-SHA-512</option></select></label>
+        <label>Server seed read as
+          <select name="encoding"><option value="text">Text</option><option value="hex">Hex bytes</option></select></label>
+      </div>
+    </details>
+    <div class="vf-actions vf-wide"><button class="btn btn-primary" type="submit">Verify</button><button class="btn vf-reset" type="reset">Reset to demo</button></div>
+    <div id="vf-result" class="vf-result vf-wide" aria-live="polite"></div>
+    <noscript><p class="vf-status vf-bad">The verifier needs JavaScript. The formulas below let you run the same check in your own script.</p></noscript>
+  </form>
+
+  <h2 id="how-to-verify-a-provably-fair-result">How to verify a provably fair result</h2>
+  <ol>
+    <li>Copy the server seed hash the site shows before you bet, along with your client seed.</li>
+    <li>After playing, rotate to a new seed pair. The site then reveals the old server seed.</li>
+    <li>Paste both seeds, the hash and the nonce of the bet you want to check.</li>
+    <li>Compare the cards or the item with your bet history. If they differ, check the formula settings against the site's own fairness page.</li>
+  </ol>
+  <p>If any of these terms are new, our guide to <a href="/provably-fair-explained.html">how provably fair games work</a> explains seeds, hashes and nonces first.</p>
+
+  <h2 id="how-a-provably-fair-hi-lo-game-draws-cards">How a provably fair hi-lo game draws cards</h2>
+  <p>A provably fair hi-lo game turns each random number into one of 52 cards. The site runs HMAC-SHA-256 with the server seed as the key and the client seed, nonce and round as the message. Every 4 bytes of output become a number from 0 up to 1, which is multiplied by 52 and rounded down.</p>
+  <p>The result is a position in a fixed list. This tool uses the order 2♦, 2♥, 2♠, 2♣, 3♦ and so on, up to A♣ at position 51. Each HMAC gives eight cards. When a round needs a ninth, the round number goes up by one and the calculation runs again.</p>
+  <p>Cards are drawn from an unlimited deck, so the same card can appear twice in a round. The seeds fix the cards only. Your higher or lower guess and the payout for it come from the game's rules, which you need to read separately.</p>
+
+  <h2 id="how-a-provably-fair-case-opening-system-picks-an-item">How a provably fair case opening system picks an item</h2>
+  <p>A provably fair case opening system gives every item a block of ticket numbers, sized by its chance. The seeds produce one random number, the site scales it to a ticket, and the item holding that ticket is the prize.</p>
+  <p>Take a case with 100,000 tickets and a legendary item at 0.5%. That item owns 500 tickets. In the demo case it is listed last, so its tickets run from 99,501 to 100,000.</p>
+  <p>Order matters here. If the site lists its rarest item first and you list it last, the ticket will be right and the item will be wrong. Copy the items in the order the site publishes, with the chances that applied when you opened the case.</p>
+
+  <h2 id="worked-example">Worked example with the demo seeds</h2>
+  <p>The demo server seed hashes to <code>e69b9b32…a8c730</code>, which matches the hash in the form. With client seed <code>my-client-seed</code> and nonce 1, the first number is 0.3409001017.</p>
+  <div class="table-scroll">
+  <table>
+    <thead><tr><th scope="col">Game</th><th scope="col">Calculation</th><th scope="col">Result</th></tr></thead>
+    <tbody>
+      <tr><td>Hi-lo</td><td>0.3409001017 × 52 = 17.73, rounded down to 17</td><td>Position 17, the 6♥</td></tr>
+      <tr><td>Case opening</td><td>0.3409001017 × 100,000 = 34,090.01, rounded down, plus 1</td><td>Ticket 34,091, a Common item</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="when-your-result-does-not-match">When your result does not match</h2>
+  <p>Start with the server seed hash. If that check fails, make sure you pasted the hash belonging to the same seed pair, because sites show a new hash as soon as you rotate. A failed hash check on the correct pair is serious, and you should ask the site to explain it.</p>
+  <p>If the hash matches and the result does not, the formula is the likely cause. There is no single standard. Sites differ in how they join the seeds, whether they use SHA-256 or SHA-512, and how they map numbers to cards or tickets. Some use a plain hash of the joined seeds with no HMAC, which this tool does not cover.</p>
+  <p>Check the nonce too. Some sites count the first bet as 0 and others as 1.</p>
+
+  <h2 id="what-a-match-proves">What a match proves</h2>
+  <p>A match shows that the site committed to its server seed before the bet and that the result follows from the seeds. It says nothing about the size of the house edge, whether the site is licensed or whether it pays out.</p>
+  <p>It also covers only games built this way. Most slots from outside studios use a tested random number generator instead, as our guide to <a href="/casino-game-aggregators-explained.html">casino game aggregators</a> explains.</p>
+
+  <section class="faq">
+  <h2 id="frequently-asked-questions">Frequently asked questions</h2>
+  <h3>Is it safe to paste my server seed here?</h3>
+  <p>Yes, if it has already been revealed. A revealed server seed is retired and can't affect future bets. The verifier runs in your browser and sends nothing to a server.</p>
+  <h3>Can this tool predict the next card or case?</h3>
+  <p>No. The active server seed is secret until you rotate it, and its hash can't be reversed to find it. You can only check bets made with a seed that has been revealed.</p>
+  <h3>Does it work for every provably fair site?</h3>
+  <p>No. It covers HMAC-SHA-256 and HMAC-SHA-512 with three common ways of joining the client seed and nonce. If a site publishes a different formula, use that formula to check your result.</p>
+  <h3>Why does the order of items in a case matter?</h3>
+  <p>Each item owns a block of ticket numbers, and the blocks follow the order of the list. Changing the order moves the blocks, so the same ticket would point to a different item.</p>
+  </section>
+
+  <h2 id="related-guides">Related guides</h2>
+  <p>Verifiable games are usually played with crypto balances. See <a href="/crypto-payments-for-igaming.html">how crypto payments work for iGaming operators</a> for the cashier side.</p>
+
+  <h2 id="sources">Sources and code</h2>
+  <p class="sources">The code is tested against the official HMAC test values in <a href="https://www.rfc-editor.org/rfc/rfc4231">RFC 4231</a>. You can read the <a href="https://github.com/igamingcryptoinsights/igamingcryptoinsights.github.io/blob/main/assets/js/provably-fair.js">verifier source code</a> and its tests on GitHub. The card order and 4-byte method follow a published casino implementation, checked in December 2026.</p>
+  <script type="module" src="/assets/js/verifier-ui.js"></script>
+<!--/prose--></article>
+<aside class="toc"><div class="toc-box"><h2>On this page</h2><ol><li><a href="#verify-a-result">Verify a result</a></li><li><a href="#how-to-verify-a-provably-fair-result">How to verify a provably fair result</a></li><li><a href="#how-a-provably-fair-hi-lo-game-draws-cards">How a provably fair hi-lo game draws cards</a></li><li><a href="#how-a-provably-fair-case-opening-system-picks-an-item">How a provably fair case opening system picks an item</a></li><li><a href="#worked-example">Worked example with the demo seeds</a></li><li><a href="#when-your-result-does-not-match">When your result does not match</a></li><li><a href="#what-a-match-proves">What a match proves</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#sources">Sources and code</a></li></ol></div><div class="toc-side"><strong>New to the jargon?</strong>Every term used on this site is defined in the <a href="/glossary.html">glossary →</a></div></aside>
+</div>
+<section class="related"><div class="container">
+  <div class="section-head"><div><span class="eyebrow">Keep reading</span><h2>Related guides</h2></div><a class="more" href="/guides.html">All guides →</a></div>
+  <div class="grid grid-3"><article class="card">
+      <div class="card-thumb thumb-crypto" aria-hidden="true">#hash</div>
+      <a class="pill pill-crypto" href="/crypto.html">Crypto</a>
+      <h3><a href="/provably-fair-explained.html">Provably fair games, explained step by step</a></h3>
+      <p>How server seeds, client seeds and hashes let a player check a result, and what the method cannot prove.</p>
+      <div class="card-foot"><span>18 December 2026</span><span>4 min read</span></div>
+    </article><article class="card">
+      <div class="card-thumb thumb-saas" aria-hidden="true">API</div>
+      <a class="pill pill-saas" href="/igaming-saas.html">iGaming SaaS</a>
+      <h3><a href="/casino-game-aggregators-explained.html">Casino game aggregators explained</a></h3>
+      <p>How one integration brings you thousands of games: studios, RGS, seamless wallets, fees and pitfalls.</p>
+      <div class="card-foot"><span>21 December 2026</span><span>6 min read</span></div>
+    </article><article class="card">
+      <div class="card-thumb thumb-crypto" aria-hidden="true">USDT</div>
+      <a class="pill pill-crypto" href="/crypto.html">Crypto</a>
+      <h3><a href="/crypto-payments-for-igaming.html">How crypto payments work for iGaming operators</a></h3>
+      <p>Wallets, gateways, stablecoins, network fees, confirmations and the compliance work that still applies.</p>
+      <div class="card-foot"><span>18 December 2026</span><span>4 min read</span></div>
+    </article></div>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0e9f6e"/><path d="M18 44V20h6v24zM30 44V30h6v14zM42 44V24h6v20z" fill="#fff"/><circle cx="45" cy="15" r="5" fill="#f5b70a"/></svg><span>iGaming <b>&amp;</b> Crypto Insights</span></a>
+      <p>Independent, plain-English guides to iGaming platforms, crypto payments and the metrics operators and SaaS teams work with every day. No casino reviews, no rankings.</p>
+    </div>
+    <div><p class="footer-title">Crypto payments</p><ul><li><a href="/hot-wallet-vs-cold-wallet-crypto-casino.html">Hot and cold wallets for crypto casinos</a></li><li><a href="/blockchain-confirmations-casino-deposits.html">How many confirmations does a casino deposit need?</a></li><li><a href="/usdt-vs-usdc-for-igaming.html">USDT vs USDC for iGaming operators</a></li><li><a href="/crypto-casino-kyc-aml.html">KYC and AML for crypto casinos</a></li><li><a href="/crypto-payments-for-igaming.html">How crypto payments work for iGaming operators</a></li><li><a href="/provably-fair-explained.html">Provably fair games, explained step by step</a></li><li><a href="/crypto.html">All crypto guides →</a></li></ul></div>
+    <div><p class="footer-title">iGaming SaaS</p><ul><li><a href="/casino-wagering-requirements-explained.html">Casino wagering requirements explained</a></li><li><a href="/igaming-affiliate-commission-models.html">CPA vs RevShare vs hybrid affiliate deals</a></li><li><a href="/player-account-management-pam-igaming.html">What is a PAM in iGaming?</a></li><li><a href="/casino-game-aggregators-explained.html">Casino game aggregators explained</a></li><li><a href="/igaming-licences-compared.html">iGaming licences compared</a></li><li><a href="/igaming-platform-models.html">Turnkey, white label or self-build?</a></li><li><a href="/igaming-metrics-ggr-ngr.html">GGR, NGR and the metrics behind iGaming deals</a></li><li><a href="/igaming-saas.html">All iGaming SaaS guides →</a></li></ul></div>
+    <div><p class="footer-title">Resources</p><ul>
+      <li><a href="/guides.html">All guides</a></li>
+      <li><a href="/provably-fair-verifier.html">Provably fair verifier</a></li>
+      <li><a href="/glossary.html">Glossary</a></li>
+      <li><a href="/about.html">About &amp; editorial approach</a></li>
+      <li><a href="https://github.com/igamingcryptoinsights/igamingcryptoinsights.github.io/issues">Suggest a topic or correction</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-rg"><div class="container">
+    <span class="badge-18-lg">18+</span>
+    <p>Educational content only, not legal, financial or investment advice. Gambling is restricted or illegal in many places: check the law where you live and operate. If gambling stops being fun, free and confidential help is available from <a href="https://www.gambleaware.org/">GambleAware</a> and <a href="https://www.gamblingtherapy.org/">Gambling Therapy</a>.</p>
+  </div></div>
+  <div class="footer-bottom"><div class="container">
+    <span>© 2026 iGaming &amp; Crypto Insights. All rights reserved.</span>
+    <nav aria-label="Footer"><a href="/about.html">About</a><a href="/glossary.html">Glossary</a><a href="/guides.html">All guides</a><a href="/sitemap.xml">Sitemap</a></nav>
+  </div></div>
+</footer>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

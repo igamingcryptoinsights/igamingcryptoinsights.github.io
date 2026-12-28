@@ -1,0 +1,18 @@
+# Search Console and analytics exports: never publish
+search console data/
+search-console*/
+*.xlsx
+*.csv
+
+# Local build output
+_site/
+.jekyll-cache/
+.sass-cache/
+
+# Python, editors, OS
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

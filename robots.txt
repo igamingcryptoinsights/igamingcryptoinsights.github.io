@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /_build/
 
 Sitemap: https://igamingcryptoinsights.github.io/sitemap.xml

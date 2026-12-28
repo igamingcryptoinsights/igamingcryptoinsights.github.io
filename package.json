@@ -1,0 +1,11 @@
+{
+  "name": "igaming-crypto-insights",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/provably-fair.test.mjs",
+    "build": "python scripts/build.py",
+    "audit": "python scripts/audit.py"
+  }
+}
