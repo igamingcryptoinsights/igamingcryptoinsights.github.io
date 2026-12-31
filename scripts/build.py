@@ -20,7 +20,7 @@ SITE = "https://igamingcryptoinsights.github.io"
 NAME = "iGaming &amp; Crypto Insights"
 NAME_TXT = "iGaming & Crypto Insights"
 REPO = "https://github.com/igamingcryptoinsights/igamingcryptoinsights.github.io"
-TODAY = "2026-12-28"
+TODAY = "2026-12-31"
 
 def _svg(d):
     return f'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
@@ -28,6 +28,7 @@ def _svg(d):
 
 ICO_COIN = _svg('<circle cx="12" cy="12" r="9"/><path d="M9.5 8h4a2 2 0 010 4h-4m0 0h4.5a2 2 0 010 4H9.5M9.5 8v8M11 6.5V8m0 8v1.5"/>')
 ICO_GRID = _svg('<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>')
+ICO_NEWS = _svg('<path d="M4 5h13v14H6a2 2 0 01-2-2z"/><path d="M17 9h3v8a2 2 0 01-2 2M7.5 9h6M7.5 12.5h6M7.5 16h4"/>')
 ICO_BOOK = _svg('<path d="M4 4.5A2.5 2.5 0 016.5 2H20v17H6.5A2.5 2.5 0 004 21.5z"/><path d="M4 21.5A2.5 2.5 0 016.5 19H20v3H6.5"/>')
 ICO_LIST = _svg('<path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/>')
 ICO_CHECK = _svg('<path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>')
@@ -36,10 +37,12 @@ ICO_INFO = _svg('<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/>'
 CATS = {
     "crypto": {"name": "Crypto payments", "short": "Crypto", "page": "crypto.html", "ico": ICO_COIN, "pill": "pill-crypto", "icls": "ico-crypto", "thumb": "thumb-crypto"},
     "saas": {"name": "iGaming platforms &amp; SaaS", "short": "iGaming SaaS", "page": "igaming-saas.html", "ico": ICO_GRID, "pill": "pill-saas", "icls": "ico-saas", "thumb": "thumb-saas"},
+    "industry": {"name": "Betting &amp; industry news", "short": "Industry", "page": "industry.html", "ico": ICO_NEWS, "pill": "pill-industry", "icls": "ico-industry", "thumb": "thumb-industry"},
 }
 
 _DATA = json.loads((ROOT / "_data" / "site.json").read_text(encoding="utf-8"))
 RELATED = {x["slug"]: x["related"] for x in _DATA["guides"] + _DATA["tools"]}
+NEWS = {x["slug"] for x in _DATA["guides"] if x.get("news")}
 UPDATED = {x["slug"]: x["updated"] for x in _DATA["guides"] + _DATA["tools"]}
 
 
@@ -51,7 +54,7 @@ def _row(x):
 GUIDES = [_row(x) for x in _DATA["guides"]]
 TOOLS = [_row(x) for x in _DATA["tools"]]
 ITEMS = GUIDES + TOOLS
-FOLDERS = {"crypto": "crypto-payments", "saas": "igaming-platforms"}
+FOLDERS = {"crypto": "crypto-payments", "saas": "igaming-platforms", "industry": "betting-industry"}
 PAGES = {  # non-guide content pages that get the article layout
     "glossary": {"crumb": "Glossary", "toc": False},
     "about": {"crumb": "About", "toc": True},
@@ -64,6 +67,7 @@ GLOSSARY_KEYS = {
     "saas": [("aggregator", "Aggregator"), ("pam", "PAM"), ("back-office", "Back office"), ("turnkey", "Turnkey platform"),
              ("white-label", "White label"), ("ggr", "GGR"), ("ngr", "NGR"), ("revenue-share", "Revenue share"), ("cpa", "CPA"), ("negative-carryover", "Negative carryover"), ("wagering-requirement", "Wagering requirement"),
              ("rtp", "RTP"), ("rng", "RNG"), ("rgs", "RGS"), ("seamless-wallet", "Seamless wallet"), ("volatility", "Volatility")],
+    "industry": [("accumulator", "Accumulator"), ("event-contract", "Event contract"), ("handle", "Handle"), ("hold", "Hold"), ("overround", "Overround"), ("ggr", "GGR"), ("kyc", "KYC")],
 }
 
 
@@ -121,6 +125,7 @@ def header(active=""):
         return ' aria-current="page"' if key == active else ""
     crypto = "".join(mega_link(s[0], "crypto") for s in [x for x in GUIDES if x[3] == "crypto"][:3])
     saas = "".join(mega_link(s[0], "saas") for s in [x for x in GUIDES if x[3] == "saas"][:3])
+    industry = "".join(mega_link(s[0], "industry") for s in [x for x in GUIDES if x[3] == "industry"][:3])
     return f'''<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="topbar"><div class="container">
@@ -137,6 +142,7 @@ def header(active=""):
           <div class="mega" id="mega-guides"><div class="container mega-inner">
             <div class="mega-col"><p class="menu-title">Crypto payments</p><ul>{crypto}</ul><a class="mega-all" href="/crypto.html">Crypto payments hub →</a></div>
             <div class="mega-col"><p class="menu-title">iGaming platforms &amp; SaaS</p><ul>{saas}</ul><a class="mega-all" href="/igaming-saas.html">iGaming SaaS hub →</a></div>
+            <div class="mega-col"><p class="menu-title">Betting &amp; industry news</p><ul>{industry}</ul><a class="mega-all" href="/industry.html">Industry hub →</a></div>
             <div class="mega-col"><p class="menu-title">Reference</p><ul>
               <li><a class="mega-link" href="/glossary.html"><span class="mega-ico ico-ref">{ICO_BOOK}</span><div><strong>iGaming &amp; crypto glossary</strong><span>Plain definitions of the terms in contracts and integrations</span></div></a></li>
               <li><a class="mega-link" href="/provably-fair-verifier.html"><span class="mega-ico ico-ref">{ICO_CHECK}</span><div><strong>Provably fair verifier</strong><span>Check hi-lo and case opening results</span></div></a></li>
@@ -148,6 +154,7 @@ def header(active=""):
         </li>
         <li><a href="/crypto.html"{cur("crypto")}>Crypto</a></li>
         <li><a href="/igaming-saas.html"{cur("saas")}>iGaming SaaS</a></li>
+        <li><a href="/industry.html"{cur("industry")}>Industry</a></li>
         <li><a href="/glossary.html"{cur("glossary")}>Glossary</a></li>
         <li><a href="/about.html"{cur("about")}>About</a></li>
         <li class="mobile-cta"><a href="/guides.html">Browse all guides</a></li>
@@ -168,10 +175,11 @@ def footer():
   <div class="container footer-top">
     <div class="footer-brand">
       <a class="brand" href="/">{LOGO}<span>iGaming <b>&amp;</b> Crypto Insights</span></a>
-      <p>Independent, plain-English guides to iGaming platforms, crypto payments and the metrics operators and SaaS teams work with every day. No casino reviews, no rankings.</p>
+      <p>Independent, plain-English guides to iGaming platforms, crypto payments, sports betting and industry news for operators and SaaS teams. No casino reviews, no rankings.</p>
     </div>
     <div><p class="footer-title">Crypto payments</p><ul>{links("crypto")}<li><a href="/crypto.html">All crypto guides →</a></li></ul></div>
     <div><p class="footer-title">iGaming SaaS</p><ul>{links("saas")}<li><a href="/igaming-saas.html">All iGaming SaaS guides →</a></li></ul></div>
+    <div><p class="footer-title">Betting &amp; industry</p><ul>{links("industry")}<li><a href="/industry.html">All industry guides and news →</a></li></ul></div>
     <div><p class="footer-title">Resources</p><ul>
       <li><a href="/guides.html">All guides</a></li>
       <li><a href="/provably-fair-verifier.html">Provably fair verifier</a></li>
@@ -338,7 +346,7 @@ def page_schema(slug, h1, head_custom):
                 "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
                 "image": f"{SITE}/assets/img/og/{slug}.png", "datePublished": g(slug)[4], "dateModified": UPDATED[slug]}
     elif any(x[0] == slug for x in GUIDES):
-        data = {**base, "@type": "Article", "headline": title, "image": f"{SITE}/assets/img/og/{slug}.png",
+        data = {**base, "@type": "NewsArticle" if slug in NEWS else "Article", "headline": title, "image": f"{SITE}/assets/img/og/{slug}.png",
                 "datePublished": g(slug)[4], "dateModified": UPDATED[slug],
                 "author": {"@type": "Organization", "@id": f"{SITE}/#org", "name": NAME_TXT, "url": f"{SITE}/about.html"},
                 "mainEntityOfPage": url, "articleSection": html.unescape(CATS[g(slug)[3]]["name"])}
@@ -469,8 +477,8 @@ def build_home():
 }}
 </script>'''
     az = "".join(f'<a href="/glossary.html#{k}">{L}</a>' for L, k in [
-        ("A", "aggregator"), ("B", "back-office"), ("C", "cold-wallet"), ("E", "erc-20"), ("F", "finality"), ("G", "ggr"), ("H", "hot-wallet"),
-        ("K", "kyc"), ("M", "mica"), ("N", "negative-carryover"), ("P", "pam"), ("R", "revenue-share"), ("S", "stablecoin"), ("T", "travel-rule"),
+        ("A", "accumulator"), ("B", "back-office"), ("C", "cold-wallet"), ("E", "erc-20"), ("F", "finality"), ("G", "ggr"), ("H", "handle"),
+        ("K", "kyc"), ("M", "mica"), ("N", "negative-carryover"), ("O", "overround"), ("P", "pam"), ("R", "revenue-share"), ("S", "stablecoin"), ("T", "travel-rule"),
         ("V", "volatility"), ("W", "wagering-requirement")])
     out = f'''{head(custom)}
 {header("home")}
@@ -482,7 +490,7 @@ def build_home():
     <p class="lede">How online casinos, sportsbooks and crypto payment systems fit together, explained for operators, product managers and the SaaS teams that build for them. Each guide sticks to how things work and the trade-offs you face, so it stays useful after the next market shift.</p>
     <div class="btn-row"><a class="btn btn-primary" href="/guides.html">Browse all guides →</a><a class="btn btn-ghost" href="/glossary.html">Open the glossary</a></div>
   </div>
-  <div class="hero-panel"><h2>Popular guides</h2>{panel}</div>
+  <div class="hero-panel"><h2>Just published</h2>{panel}</div>
 </div></section>
 
 <div class="container">
@@ -496,11 +504,13 @@ def build_home():
 
 <section class="section"><div class="container">
   <div class="section-head"><div><span class="eyebrow">Explore by topic</span><h2>Pick where you want to start</h2><p>Guides are grouped into topic hubs, each with its own key terms and reading order.</p></div></div>
-  <div class="grid grid-3">
+  <div class="grid grid-2">
     <article class="card topic-card"><span class="mega-ico ico-crypto">{ICO_COIN}</span><h3><a href="/crypto.html">Crypto payments</a></h3><p>Deposits, withdrawals, stablecoins, networks and verifiable game results.</p>
       <ul>{"".join(f"<li>{s[1]}</li>" for s in GUIDES if s[3] == "crypto")}</ul></article>
     <article class="card topic-card"><span class="mega-ico ico-saas">{ICO_GRID}</span><h3><a href="/igaming-saas.html">iGaming platforms &amp; SaaS</a></h3><p>Platform models, supplier deals and the revenue metrics they are priced on.</p>
       <ul>{"".join(f"<li>{s[1]}</li>" for s in GUIDES if s[3] == "saas")}</ul></article>
+    <article class="card topic-card"><span class="mega-ico ico-industry">{ICO_NEWS}</span><h3><a href="/industry.html">Betting &amp; industry news</a></h3><p>How sports betting works, the rules changing in 2027 and dated news roundups.</p>
+      <ul>{"".join(f"<li>{s[1]}</li>" for s in GUIDES if s[3] == "industry")}</ul></article>
     <article class="card topic-card"><span class="mega-ico ico-ref">{ICO_BOOK}</span><h3><a href="/glossary.html">Glossary</a></h3><p>{n_terms} short definitions of the terms you meet in contracts, licence applications and payment integrations.</p>
       <ul><li>Aggregator, PAM, back office</li><li>GGR, NGR, RTP, revenue share</li><li>Stablecoin, TRC-20, travel rule</li></ul></article>
   </div>
@@ -508,7 +518,7 @@ def build_home():
 
 <section class="section section-alt"><div class="container">
   <div class="section-head"><div><span class="eyebrow">Latest</span><h2>Latest guides</h2></div><a class="more" href="/guides.html">View all →</a></div>
-  <div class="grid grid-4">{"".join(card(s[0]) for s in GUIDES)}</div>
+  <div class="grid grid-4">{"".join(card(s[0]) for s in GUIDES[:8])}</div>
 </div></section>
 
 <section class="section"><div class="container">{tool_band()}</div></section>
@@ -516,7 +526,7 @@ def build_home():
 <section class="section principles"><div class="container">
   <div class="section-head"><div><span class="eyebrow">Editorial approach</span><h2>How the guides are written</h2><p>Read the full approach on the <a href="/about.html">about page</a>.</p></div></div>
   <div class="grid grid-3">
-    <div class="card"><span class="num">01</span><h3>Mechanics before opinions</h3><p>Each guide explains how a system works and the trade-offs involved, rather than news or hype that dates quickly.</p></div>
+    <div class="card"><span class="num">01</span><h3>Mechanics before opinions</h3><p>Each guide explains how a system works and the trade-offs involved, so it stays useful for longer. News goes in separate dated roundups.</p></div>
     <div class="card"><span class="num">02</span><h3>Opinions are labelled</h3><p>Where a point is our interpretation rather than an established fact, it is marked "Our reading" so you can weigh it yourself.</p></div>
     <div class="card"><span class="num">03</span><h3>No rankings, no advice</h3><p>We do not review or rank casinos and do not give legal, tax or investment advice. Worked figures are illustrative.</p></div>
   </div>
@@ -562,6 +572,17 @@ HUBS = {
             ("Reading supplier terms", "Percentages in a proposal only mean something once you know the base they apply to, which deductions come off first, and whether minimum fees apply in quiet months. The glossary entries below are a quick way to check terms as you read a contract."),
         ],
     },
+    "industry": {
+        "title": "Sports Betting Guides and iGaming Industry News",
+        "h1": "Betting &amp; industry news",
+        "desc": "Guides to sports betting, odds and prediction markets, plus iGaming news roundups, gambling law changes and the 2027 industry events calendar.",
+        "lede": "Sports betting, new laws and big deals shape what operators and suppliers do next. This hub explains how betting works, lists the dates that affect the industry and rounds up the news.",
+        "body": [
+            ("What this hub covers", "Two kinds of page sit here. The guides explain how things work: <a href=\"/how-bookmakers-set-odds.html\">how bookmakers set odds</a>, the <a href=\"/types-of-sports-bets.html\">main types of sports bets</a> and <a href=\"/prediction-markets-vs-sports-betting.html\">how prediction markets differ from sportsbooks</a>. The dated pages cover news, <a href=\"/gambling-law-changes-2027.html\">gambling law changes</a> and <a href=\"/igaming-events-2027.html\">industry events</a>."),
+            ("Where to start", "If you are new to betting, read the odds guide first, because margin and hold come up in every other page. If you work in compliance or strategy, start with the law changes for 2027 and use the <a href=\"/igaming-licences-compared.html\">licence comparison</a> alongside it."),
+            ("How we handle news", "Each roundup shows the dates it covers and lists the reports it is based on. Stories move on, so check the source before you act on a deadline or a figure."),
+        ],
+    },
 }
 
 
@@ -584,7 +605,7 @@ def build_hub(cat):
 {OG_DEFAULT}
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"CollectionPage","name":{json_str(h["h1"])},"url":"{url}","description":{json_str(h["desc"])},"mainEntity":{{"@type":"ItemList","itemListElement":[{items}]}}}}</script>'''
     body = "".join(f"<h2>{t}</h2><p>{p}</p>" for t, p in h["body"])
-    other = "saas" if cat == "crypto" else "crypto"
+    other = {"crypto": "saas", "saas": "industry", "industry": "saas"}[cat]
     oc = CATS[other]
     out = f'''{head(custom, trail)}
 {header(cat)}
@@ -675,7 +696,7 @@ def build_404():
 
 
 def build_sitemap():
-    urls = [("", TODAY, "1.0"), ("guides.html", TODAY, "0.9"), ("crypto.html", TODAY, "0.8"), ("igaming-saas.html", TODAY, "0.8")]
+    urls = [("", TODAY, "1.0"), ("guides.html", TODAY, "0.9"), ("crypto.html", TODAY, "0.8"), ("igaming-saas.html", TODAY, "0.8"), ("industry.html", TODAY, "0.8")]
     urls += [(f"{x[0]}.html", UPDATED[x[0]], "0.8") for x in ITEMS]
     urls += [("glossary.html", TODAY, "0.7"), ("about.html", TODAY, "0.4")]
     body = "\n".join(f"  <url>\n    <loc>{SITE}/{u}</loc>\n    <lastmod>{d}</lastmod>\n    <priority>{p}</priority>\n  </url>" for u, d, p in urls)
@@ -685,7 +706,7 @@ def build_sitemap():
 
 def build_llms():
     """Plain-text index of the site for AI assistants (llmstxt.org format)."""
-    out = [f"# {NAME_TXT}", "", "> Plain-English guides to iGaming platforms, crypto payments and the metrics operators and SaaS teams use. "
+    out = [f"# {NAME_TXT}", "", "> Plain-English guides to iGaming platforms, crypto payments, sports betting and industry news for operators and SaaS teams. "
            "No casino reviews or rankings. Educational content only.", ""]
     for cat, c in CATS.items():
         out += [f"## {html.unescape(c['name'])}", ""]

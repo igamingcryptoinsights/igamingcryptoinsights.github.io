@@ -130,7 +130,7 @@ for name, a, b, c, d, e in rows:
     print(f"{name:50}{a:6}{b:6}{c:6}{d:7}{len(body_in[name]):8}{len(main_in[name]):8}  {e}")
     if name != "index.html" and not main_in[name]:
         problems.append(f"{name}: orphan page")
-    if (ROOT / "_guides" / "crypto-payments" / name).exists() or (ROOT / "_guides" / "igaming-platforms" / name).exists() or (ROOT / "_tools" / name).exists():
+    if (ROOT / "_guides" / "crypto-payments" / name).exists() or (ROOT / "_guides" / "igaming-platforms" / name).exists() or (ROOT / "_guides" / "betting-industry" / name).exists() or (ROOT / "_tools" / name).exists():
         if len(body_in[name]) < MIN_BODY_LINKS:
             problems.append(f"{name}: only {len(body_in[name])} links from other pages' text")
 

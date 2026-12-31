@@ -28,6 +28,17 @@ const { cards } = await hiLoCards({ serverSeed, clientSeed, nonce: 1 }, 5);
 
 ## Guides
 
+### Betting and industry news
+
+- [iGaming news: 24 to 31 December 2026](https://igamingcryptoinsights.github.io/igaming-news-roundup-31-december-2026.html)
+- [12 gambling law changes to plan for in 2027](https://igamingcryptoinsights.github.io/gambling-law-changes-2027.html)
+- [Prediction markets vs sports betting](https://igamingcryptoinsights.github.io/prediction-markets-vs-sports-betting.html)
+- [How bookmakers set odds and make money](https://igamingcryptoinsights.github.io/how-bookmakers-set-odds.html)
+- [12 types of sports bets explained](https://igamingcryptoinsights.github.io/types-of-sports-bets.html)
+- [iGaming events in 2027 by date](https://igamingcryptoinsights.github.io/igaming-events-2027.html)
+
+### Platforms and payments
+
 | Crypto payments | iGaming platforms |
 | --- | --- |
 | [Hot and cold wallets](https://igamingcryptoinsights.github.io/hot-wallet-vs-cold-wallet-crypto-casino.html) | [Wagering requirements](https://igamingcryptoinsights.github.io/casino-wagering-requirements-explained.html) |
@@ -44,6 +55,7 @@ const { cards } = await hiLoCards({ serverSeed, clientSeed, nonce: 1 }, 5);
 _data/site.json              Titles, summaries, dates and related guides
 _guides/crypto-payments/     Crypto payment guides
 _guides/igaming-platforms/   Platform, licensing and metrics guides
+_guides/betting-industry/    Betting guides, law changes, events and news
 _pages/                      About, glossary and topic hubs
 _tools/                      Interactive tools
 assets/css, js, img          Styles, scripts and images

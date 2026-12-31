@@ -1,6 +1,97 @@
 {
   "guides": [
     {
+      "slug": "igaming-news-roundup-31-december-2026",
+      "title": "iGaming news: 24 to 31 December 2026",
+      "summary": "A US ban on war and death contracts, attacks on self-exclusion registers, exits from Austria and six more stories.",
+      "category": "industry",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "thumb": "News",
+      "blurb": "The nine stories that mattered this week",
+      "related": [
+        "prediction-markets-vs-sports-betting",
+        "gambling-law-changes-2027",
+        "igaming-events-2027"
+      ],
+      "news": true
+    },
+    {
+      "slug": "gambling-law-changes-2027",
+      "title": "12 gambling law changes to plan for in 2027",
+      "summary": "New taxes, licences and advertising rules in date order, from Australia and Austria to Finland and the EU.",
+      "category": "industry",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "thumb": "2027",
+      "blurb": "Taxes, licences and ad rules by date",
+      "related": [
+        "igaming-news-roundup-31-december-2026",
+        "igaming-licences-compared",
+        "igaming-events-2027"
+      ]
+    },
+    {
+      "slug": "prediction-markets-vs-sports-betting",
+      "title": "Prediction markets vs sports betting",
+      "summary": "How event contracts work, what they cost next to a sportsbook, and where the US legal fight stands.",
+      "category": "industry",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "thumb": "Yes·No",
+      "blurb": "Pricing, fees and the US court fight",
+      "related": [
+        "how-bookmakers-set-odds",
+        "types-of-sports-bets",
+        "igaming-news-roundup-31-december-2026"
+      ]
+    },
+    {
+      "slug": "how-bookmakers-set-odds",
+      "title": "How bookmakers set odds and make money",
+      "summary": "Implied probability, the margin, why lines move and why a sportsbook can still lose money in a month.",
+      "category": "industry",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "thumb": "1.91",
+      "blurb": "Probability, margin and why lines move",
+      "related": [
+        "types-of-sports-bets",
+        "prediction-markets-vs-sports-betting",
+        "igaming-metrics-ggr-ngr"
+      ]
+    },
+    {
+      "slug": "types-of-sports-bets",
+      "title": "12 types of sports bets explained",
+      "summary": "Moneylines, spreads, Asian handicaps, parlays, each-way and lay bets, each with a worked example.",
+      "category": "industry",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "thumb": "12 bets",
+      "blurb": "Every common bet type with an example",
+      "related": [
+        "how-bookmakers-set-odds",
+        "prediction-markets-vs-sports-betting",
+        "casino-wagering-requirements-explained"
+      ]
+    },
+    {
+      "slug": "igaming-events-2027",
+      "title": "iGaming events in 2027 by date",
+      "summary": "Sixteen conferences with dates and cities, who each one suits, and which shows have moved.",
+      "category": "industry",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "thumb": "16 events",
+      "blurb": "Conference dates, cities and who should go",
+      "related": [
+        "gambling-law-changes-2027",
+        "igaming-news-roundup-31-december-2026",
+        "igaming-affiliate-commission-models"
+      ]
+    },
+    {
       "slug": "hot-wallet-vs-cold-wallet-crypto-casino",
       "title": "Hot and cold wallets for crypto casinos",
       "summary": "How much to keep online, how to split the keys, and the payout rules that limit what a hack can take.",

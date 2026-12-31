@@ -41,7 +41,7 @@ function Save-Card($file, $title, $label, $colour) {
   $bmp.Save((Join-Path $out $file), 'Png'); $g.Dispose(); $bmp.Dispose()
 }
 
-$cats = @{ crypto = @('Crypto payments', '#7c5cff'); saas = @('iGaming platforms', '#0e9f6e') }
+$cats = @{ crypto = @('Crypto payments', '#7c5cff'); saas = @('iGaming platforms', '#0e9f6e'); industry = @('Betting & industry', '#2775ca') }
 foreach ($x in $data.guides) { Save-Card "$($x.slug).png" $x.title $cats[$x.category][0] $cats[$x.category][1] }
 foreach ($x in $data.tools) { Save-Card "$($x.slug).png" $x.title 'Free tool' '#f5b70a' }
 Save-Card 'default.png' 'Plain-English guides to iGaming and crypto payments' 'Guides for operators' '#0e9f6e'

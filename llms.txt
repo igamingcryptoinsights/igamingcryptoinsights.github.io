@@ -1,6 +1,6 @@
 # iGaming & Crypto Insights
 
-> Plain-English guides to iGaming platforms, crypto payments and the metrics operators and SaaS teams use. No casino reviews or rankings. Educational content only.
+> Plain-English guides to iGaming platforms, crypto payments, sports betting and industry news for operators and SaaS teams. No casino reviews or rankings. Educational content only.
 
 ## Crypto payments
 
@@ -20,6 +20,15 @@
 - [iGaming licences compared](https://igamingcryptoinsights.github.io/igaming-licences-compared.html): Curaçao, Malta, Isle of Man and Anjouan side by side: regulator fees, timelines, crypto rules and acceptance.
 - [Turnkey, white label or self-build?](https://igamingcryptoinsights.github.io/igaming-platform-models.html): The three ways to launch an online casino or sportsbook, compared on licence, control, speed and cost.
 - [GGR, NGR and the metrics behind iGaming deals](https://igamingcryptoinsights.github.io/igaming-metrics-ggr-ngr.html): The revenue and player metrics that platform fees, affiliate deals and investor reports are built on.
+
+## Betting & industry news
+
+- [iGaming news: 24 to 31 December 2026](https://igamingcryptoinsights.github.io/igaming-news-roundup-31-december-2026.html): A US ban on war and death contracts, attacks on self-exclusion registers, exits from Austria and six more stories.
+- [12 gambling law changes to plan for in 2027](https://igamingcryptoinsights.github.io/gambling-law-changes-2027.html): New taxes, licences and advertising rules in date order, from Australia and Austria to Finland and the EU.
+- [Prediction markets vs sports betting](https://igamingcryptoinsights.github.io/prediction-markets-vs-sports-betting.html): How event contracts work, what they cost next to a sportsbook, and where the US legal fight stands.
+- [How bookmakers set odds and make money](https://igamingcryptoinsights.github.io/how-bookmakers-set-odds.html): Implied probability, the margin, why lines move and why a sportsbook can still lose money in a month.
+- [12 types of sports bets explained](https://igamingcryptoinsights.github.io/types-of-sports-bets.html): Moneylines, spreads, Asian handicaps, parlays, each-way and lay bets, each with a worked example.
+- [iGaming events in 2027 by date](https://igamingcryptoinsights.github.io/igaming-events-2027.html): Sixteen conferences with dates and cities, who each one suits, and which shows have moved.
 
 ## Tools and reference
 
