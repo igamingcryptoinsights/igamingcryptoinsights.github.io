@@ -26,11 +26,21 @@ const { matches } = await checkCommitment(serverSeed, hashShownBeforeBet);
 const { cards } = await hiLoCards({ serverSeed, clientSeed, nonce: 1 }, 5);
 ```
 
+## News
+
+All stories are on the [news page](https://igamingcryptoinsights.github.io/news.html) and in the [RSS feed](https://igamingcryptoinsights.github.io/feed.xml).
+
+- [Bally's Intralot takes on William Hill owner Evoke](https://igamingcryptoinsights.github.io/ballys-intralot-evoke-takeover-william-hill.html)
+- [Kalshi held in contempt in Washington state](https://igamingcryptoinsights.github.io/kalshi-contempt-washington-state.html)
+- [Wisconsin signs mobile betting deals with five tribes](https://igamingcryptoinsights.github.io/wisconsin-mobile-sports-betting-tribal-deal.html)
+- [Australia's new gambling rules start](https://igamingcryptoinsights.github.io/australia-gambling-rules-january-2027.html)
+- [China's cross-border gambling rules now cover crypto](https://igamingcryptoinsights.github.io/china-cross-border-gambling-crypto-rules.html)
+- [iGaming news: 24 to 31 December 2026](https://igamingcryptoinsights.github.io/igaming-news-roundup-31-december-2026.html)
+
 ## Guides
 
-### Betting and industry news
+### Betting and industry
 
-- [iGaming news: 24 to 31 December 2026](https://igamingcryptoinsights.github.io/igaming-news-roundup-31-december-2026.html)
 - [12 gambling law changes to plan for in 2027](https://igamingcryptoinsights.github.io/gambling-law-changes-2027.html)
 - [Prediction markets vs sports betting](https://igamingcryptoinsights.github.io/prediction-markets-vs-sports-betting.html)
 - [How bookmakers set odds and make money](https://igamingcryptoinsights.github.io/how-bookmakers-set-odds.html)
@@ -55,7 +65,8 @@ const { cards } = await hiLoCards({ serverSeed, clientSeed, nonce: 1 }, 5);
 _data/site.json              Titles, summaries, dates and related guides
 _guides/crypto-payments/     Crypto payment guides
 _guides/igaming-platforms/   Platform, licensing and metrics guides
-_guides/betting-industry/    Betting guides, law changes, events and news
+_guides/betting-industry/    Betting guides, law changes and events
+_guides/news/                News stories, one event per page
 _pages/                      About, glossary and topic hubs
 _tools/                      Interactive tools
 assets/css, js, img          Styles, scripts and images

@@ -1,10 +1,95 @@
 {
   "guides": [
     {
+      "slug": "ballys-intralot-evoke-takeover-william-hill",
+      "title": "Bally's Intralot takes on William Hill owner Evoke",
+      "summary": "The £243m takeover was set for 1 January. The dates, the debt and what it means for William Hill, 888 and Mr Green.",
+      "category": "news",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "thumb": "£243m",
+      "blurb": "Dates, debt and the new board",
+      "art": "merge",
+      "related": [
+        "igaming-news-roundup-31-december-2026",
+        "gambling-law-changes-2027",
+        "igaming-metrics-ggr-ngr"
+      ],
+      "news": true
+    },
+    {
+      "slug": "kalshi-contempt-washington-state",
+      "title": "Kalshi held in contempt in Washington state",
+      "summary": "A judge ruled that a ban on event contracts also covers bets placed through brokers. Penalties run from 5 November.",
+      "category": "news",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "thumb": "$125k",
+      "blurb": "Why broker orders broke the ban",
+      "art": "gavel",
+      "related": [
+        "prediction-markets-vs-sports-betting",
+        "wisconsin-mobile-sports-betting-tribal-deal",
+        "igaming-news-roundup-31-december-2026"
+      ],
+      "news": true
+    },
+    {
+      "slug": "wisconsin-mobile-sports-betting-tribal-deal",
+      "title": "Wisconsin signs mobile betting deals with five tribes",
+      "summary": "Five of 11 tribes can offer statewide mobile betting if the federal government agrees. The other six object.",
+      "category": "news",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "thumb": "5 of 11",
+      "blurb": "Why betting cannot start yet",
+      "art": "phone",
+      "related": [
+        "kalshi-contempt-washington-state",
+        "how-bookmakers-set-odds",
+        "types-of-sports-bets"
+      ],
+      "news": true
+    },
+    {
+      "slug": "australia-gambling-rules-january-2027",
+      "title": "Australia's new gambling rules start",
+      "summary": "Limits on betting ads, a ban on commissions and new duties for banks, app stores and search engines from 1 January.",
+      "category": "news",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "thumb": "3 locks",
+      "blurb": "Ads, commissions and payment blocks",
+      "art": "lock",
+      "related": [
+        "gambling-law-changes-2027",
+        "igaming-affiliate-commission-models",
+        "china-cross-border-gambling-crypto-rules"
+      ],
+      "news": true
+    },
+    {
+      "slug": "china-cross-border-gambling-crypto-rules",
+      "title": "China's cross-border gambling rules now cover crypto",
+      "summary": "Decree 852 starts on 1 January. It covers betting sites abroad, crypto transfers, banks, app stores and travel firms.",
+      "category": "news",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "thumb": "No. 852",
+      "blurb": "Crypto transfers, fines and exit bans",
+      "art": "globe",
+      "related": [
+        "crypto-casino-kyc-aml",
+        "usdt-vs-usdc-for-igaming",
+        "australia-gambling-rules-january-2027"
+      ],
+      "news": true
+    },
+    {
       "slug": "igaming-news-roundup-31-december-2026",
       "title": "iGaming news: 24 to 31 December 2026",
       "summary": "A US ban on war and death contracts, attacks on self-exclusion registers, exits from Austria and six more stories.",
-      "category": "industry",
+      "category": "news",
       "published": "2026-12-31",
       "updated": "2026-12-31",
       "thumb": "News",
@@ -14,7 +99,8 @@
         "gambling-law-changes-2027",
         "igaming-events-2027"
       ],
-      "news": true
+      "news": true,
+      "art": "news"
     },
     {
       "slug": "gambling-law-changes-2027",
@@ -22,14 +108,15 @@
       "summary": "New taxes, licences and advertising rules in date order, from Australia and Austria to Finland and the EU.",
       "category": "industry",
       "published": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "thumb": "2027",
       "blurb": "Taxes, licences and ad rules by date",
       "related": [
         "igaming-news-roundup-31-december-2026",
         "igaming-licences-compared",
         "igaming-events-2027"
-      ]
+      ],
+      "art": "scale"
     },
     {
       "slug": "prediction-markets-vs-sports-betting",
@@ -37,14 +124,15 @@
       "summary": "How event contracts work, what they cost next to a sportsbook, and where the US legal fight stands.",
       "category": "industry",
       "published": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "thumb": "Yes·No",
       "blurb": "Pricing, fees and the US court fight",
       "related": [
         "how-bookmakers-set-odds",
         "types-of-sports-bets",
         "igaming-news-roundup-31-december-2026"
-      ]
+      ],
+      "art": "trend"
     },
     {
       "slug": "how-bookmakers-set-odds",
@@ -59,7 +147,8 @@
         "types-of-sports-bets",
         "prediction-markets-vs-sports-betting",
         "igaming-metrics-ggr-ngr"
-      ]
+      ],
+      "art": "chart"
     },
     {
       "slug": "types-of-sports-bets",
@@ -74,7 +163,8 @@
         "how-bookmakers-set-odds",
         "prediction-markets-vs-sports-betting",
         "casino-wagering-requirements-explained"
-      ]
+      ],
+      "art": "ticket"
     },
     {
       "slug": "igaming-events-2027",
@@ -89,7 +179,8 @@
         "gambling-law-changes-2027",
         "igaming-news-roundup-31-december-2026",
         "igaming-affiliate-commission-models"
-      ]
+      ],
+      "art": "calendar"
     },
     {
       "slug": "hot-wallet-vs-cold-wallet-crypto-casino",
@@ -104,7 +195,8 @@
         "blockchain-confirmations-casino-deposits",
         "crypto-payments-for-igaming",
         "crypto-casino-kyc-aml"
-      ]
+      ],
+      "art": "wallet"
     },
     {
       "slug": "blockchain-confirmations-casino-deposits",
@@ -119,7 +211,8 @@
         "hot-wallet-vs-cold-wallet-crypto-casino",
         "usdt-vs-usdc-for-igaming",
         "crypto-payments-for-igaming"
-      ]
+      ],
+      "art": "blocks"
     },
     {
       "slug": "casino-wagering-requirements-explained",
@@ -134,7 +227,8 @@
         "igaming-affiliate-commission-models",
         "igaming-metrics-ggr-ngr",
         "player-account-management-pam-igaming"
-      ]
+      ],
+      "art": "percent"
     },
     {
       "slug": "igaming-affiliate-commission-models",
@@ -142,14 +236,15 @@
       "summary": "What each affiliate deal costs an operator, how negative carryover works, and the terms to check first.",
       "category": "saas",
       "published": "2026-12-24",
-      "updated": "2026-12-24",
+      "updated": "2027-01-01",
       "thumb": "CPA",
       "blurb": "Affiliate deals, break-even and carryover",
       "related": [
         "igaming-metrics-ggr-ngr",
         "casino-wagering-requirements-explained",
         "igaming-platform-models"
-      ]
+      ],
+      "art": "users"
     },
     {
       "slug": "player-account-management-pam-igaming",
@@ -164,7 +259,8 @@
         "igaming-platform-models",
         "casino-game-aggregators-explained",
         "casino-wagering-requirements-explained"
-      ]
+      ],
+      "art": "account"
     },
     {
       "slug": "usdt-vs-usdc-for-igaming",
@@ -179,7 +275,8 @@
         "crypto-payments-for-igaming",
         "blockchain-confirmations-casino-deposits",
         "igaming-licences-compared"
-      ]
+      ],
+      "art": "coin"
     },
     {
       "slug": "crypto-casino-kyc-aml",
@@ -187,14 +284,15 @@
       "summary": "When to verify players, how blockchain screening works, the travel rule and the red flags to watch.",
       "category": "crypto",
       "published": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2027-01-01",
       "thumb": "KYC",
       "blurb": "Player checks, deposit screening, travel rule",
       "related": [
         "igaming-licences-compared",
         "player-account-management-pam-igaming",
         "hot-wallet-vs-cold-wallet-crypto-casino"
-      ]
+      ],
+      "art": "id"
     },
     {
       "slug": "casino-game-aggregators-explained",
@@ -209,7 +307,8 @@
         "provably-fair-explained",
         "player-account-management-pam-igaming",
         "igaming-metrics-ggr-ngr"
-      ]
+      ],
+      "art": "plug"
     },
     {
       "slug": "igaming-licences-compared",
@@ -224,7 +323,8 @@
         "igaming-platform-models",
         "crypto-casino-kyc-aml",
         "igaming-affiliate-commission-models"
-      ]
+      ],
+      "art": "licence"
     },
     {
       "slug": "crypto-payments-for-igaming",
@@ -239,7 +339,8 @@
         "crypto-casino-kyc-aml",
         "usdt-vs-usdc-for-igaming",
         "provably-fair-explained"
-      ]
+      ],
+      "art": "card"
     },
     {
       "slug": "provably-fair-explained",
@@ -254,7 +355,8 @@
         "provably-fair-verifier",
         "casino-game-aggregators-explained",
         "crypto-casino-kyc-aml"
-      ]
+      ],
+      "art": "key"
     },
     {
       "slug": "igaming-platform-models",
@@ -269,7 +371,8 @@
         "igaming-licences-compared",
         "player-account-management-pam-igaming",
         "igaming-metrics-ggr-ngr"
-      ]
+      ],
+      "art": "layers"
     },
     {
       "slug": "igaming-metrics-ggr-ngr",
@@ -284,7 +387,8 @@
         "igaming-affiliate-commission-models",
         "igaming-platform-models",
         "casino-wagering-requirements-explained"
-      ]
+      ],
+      "art": "chart"
     }
   ],
   "tools": [
@@ -301,7 +405,12 @@
         "provably-fair-explained",
         "casino-game-aggregators-explained",
         "crypto-payments-for-igaming"
-      ]
+      ],
+      "art": "shield"
     }
-  ]
+  ],
+  "pages": {
+    "glossary": "2026-12-31",
+    "about": "2027-01-01"
+  }
 }

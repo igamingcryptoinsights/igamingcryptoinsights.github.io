@@ -63,4 +63,22 @@
       if (el) obs.observe(el);
     });
   }
+
+  // Reading progress on article pages
+  var bar = document.querySelector('.progress span');
+  var article = document.querySelector('article.prose');
+  if (bar && article) {
+    var queued = false;
+    var draw = function () {
+      queued = false;
+      var box = article.getBoundingClientRect();
+      var total = box.height - window.innerHeight * 0.6;
+      var done = total > 0 ? Math.min(1, Math.max(0, (120 - box.top) / total)) : 1;
+      bar.style.transform = 'scaleX(' + done + ')';
+    };
+    window.addEventListener('scroll', function () {
+      if (!queued) { queued = true; requestAnimationFrame(draw); }
+    }, { passive: true });
+    draw();
+  }
 })();

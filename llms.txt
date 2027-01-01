@@ -2,6 +2,15 @@
 
 > Plain-English guides to iGaming platforms, crypto payments, sports betting and industry news for operators and SaaS teams. No casino reviews or rankings. Educational content only.
 
+## iGaming news
+
+- [Bally's Intralot takes on William Hill owner Evoke](https://igamingcryptoinsights.github.io/ballys-intralot-evoke-takeover-william-hill.html): The £243m takeover was set for 1 January. The dates, the debt and what it means for William Hill, 888 and Mr Green.
+- [Kalshi held in contempt in Washington state](https://igamingcryptoinsights.github.io/kalshi-contempt-washington-state.html): A judge ruled that a ban on event contracts also covers bets placed through brokers. Penalties run from 5 November.
+- [Wisconsin signs mobile betting deals with five tribes](https://igamingcryptoinsights.github.io/wisconsin-mobile-sports-betting-tribal-deal.html): Five of 11 tribes can offer statewide mobile betting if the federal government agrees. The other six object.
+- [Australia's new gambling rules start](https://igamingcryptoinsights.github.io/australia-gambling-rules-january-2027.html): Limits on betting ads, a ban on commissions and new duties for banks, app stores and search engines from 1 January.
+- [China's cross-border gambling rules now cover crypto](https://igamingcryptoinsights.github.io/china-cross-border-gambling-crypto-rules.html): Decree 852 starts on 1 January. It covers betting sites abroad, crypto transfers, banks, app stores and travel firms.
+- [iGaming news: 24 to 31 December 2026](https://igamingcryptoinsights.github.io/igaming-news-roundup-31-december-2026.html): A US ban on war and death contracts, attacks on self-exclusion registers, exits from Austria and six more stories.
+
 ## Crypto payments
 
 - [Hot and cold wallets for crypto casinos](https://igamingcryptoinsights.github.io/hot-wallet-vs-cold-wallet-crypto-casino.html): How much to keep online, how to split the keys, and the payout rules that limit what a hack can take.
@@ -21,9 +30,8 @@
 - [Turnkey, white label or self-build?](https://igamingcryptoinsights.github.io/igaming-platform-models.html): The three ways to launch an online casino or sportsbook, compared on licence, control, speed and cost.
 - [GGR, NGR and the metrics behind iGaming deals](https://igamingcryptoinsights.github.io/igaming-metrics-ggr-ngr.html): The revenue and player metrics that platform fees, affiliate deals and investor reports are built on.
 
-## Betting & industry news
+## Betting & industry
 
-- [iGaming news: 24 to 31 December 2026](https://igamingcryptoinsights.github.io/igaming-news-roundup-31-december-2026.html): A US ban on war and death contracts, attacks on self-exclusion registers, exits from Austria and six more stories.
 - [12 gambling law changes to plan for in 2027](https://igamingcryptoinsights.github.io/gambling-law-changes-2027.html): New taxes, licences and advertising rules in date order, from Australia and Austria to Finland and the EU.
 - [Prediction markets vs sports betting](https://igamingcryptoinsights.github.io/prediction-markets-vs-sports-betting.html): How event contracts work, what they cost next to a sportsbook, and where the US legal fight stands.
 - [How bookmakers set odds and make money](https://igamingcryptoinsights.github.io/how-bookmakers-set-odds.html): Implied probability, the margin, why lines move and why a sportsbook can still lose money in a month.

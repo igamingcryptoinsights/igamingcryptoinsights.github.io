@@ -83,7 +83,8 @@ for name, t in pages.items():
     if not (SITE / og).is_file():
         bad(f"share image missing: {og}")
     for img in re.findall(r"<img[^>]*>", t):
-        if not re.search(r'alt="[^"]+"', img) or "width=" not in img or "height=" not in img:
+        decorative = 'class="' in img and "/thumb/" in img
+        if not re.search(r'alt="[^"]*"' if decorative else r'alt="[^"]+"', img) or "width=" not in img or "height=" not in img:
             bad(f"image needs alt, width and height: {img[:80]}")
 
     main = first(r"(<main.*?</main>)", re.sub(r"<script.*?</script>", "", t, flags=re.S))
@@ -121,6 +122,9 @@ for name, t in pages.items():
 
 for counter, label in ((titles, "title"), (descs, "description")):
     problems += [f"duplicate {label}: {k}" for k, n in counter.items() if n > 1]
+for feed_url in re.findall(r"<link>(.*?)</link>", (SITE / "feed.xml").read_text(encoding="utf-8"))[1:]:
+    if not (SITE / feed_url.removeprefix(URL)).is_file():
+        problems.append(f"feed links to a missing page: {feed_url}")
 listed = set(re.findall(r"<loc>(.*?)</loc>", (SITE / "sitemap.xml").read_text(encoding="utf-8")))
 actual = {URL + ("" if n == "index.html" else n) for n in pages if n != "404.html"}
 problems += [f"sitemap mismatch: {u}" for u in listed ^ actual]
@@ -130,7 +134,7 @@ for name, a, b, c, d, e in rows:
     print(f"{name:50}{a:6}{b:6}{c:6}{d:7}{len(body_in[name]):8}{len(main_in[name]):8}  {e}")
     if name != "index.html" and not main_in[name]:
         problems.append(f"{name}: orphan page")
-    if (ROOT / "_guides" / "crypto-payments" / name).exists() or (ROOT / "_guides" / "igaming-platforms" / name).exists() or (ROOT / "_guides" / "betting-industry" / name).exists() or (ROOT / "_tools" / name).exists():
+    if any(p.name == name for d in ("_guides", "_tools") for p in (ROOT / d).rglob("*.html")):
         if len(body_in[name]) < MIN_BODY_LINKS:
             problems.append(f"{name}: only {len(body_in[name])} links from other pages' text")
 
