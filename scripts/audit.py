@@ -41,6 +41,7 @@ def links(name, text):
         if re.match(r"[a-z]+:", href):
             continue
         path, _, frag = href.partition("#")
+        path = path.partition("?")[0]
         target = name if not path else (path.lstrip("/") or "index.html")
         if not (SITE / target).is_file():
             problems.append(f"{name}: broken link {href}")

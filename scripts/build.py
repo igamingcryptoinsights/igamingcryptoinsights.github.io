@@ -8,6 +8,7 @@ with a permalink, so the folder it sits in never changes its public URL. The
 script also writes a local preview of the published site to _site/.
 Safe to run repeatedly. See README.md for how to add a guide.
 """
+import hashlib
 import html
 import json
 import math
@@ -24,6 +25,14 @@ SITE = "https://igamingcryptoinsights.github.io"
 NAME = "iGaming &amp; Crypto Insights"
 NAME_TXT = "iGaming & Crypto Insights"
 REPO = "https://github.com/igamingcryptoinsights/igamingcryptoinsights.github.io"
+
+
+def asset(path):
+    """Asset URL tagged with a hash of the file, so a cached old copy is never
+    paired with a new page. Line endings are ignored to keep it stable on Windows."""
+    data = (ROOT / path.lstrip("/")).read_bytes().replace(b"\r\n", b"\n")
+    return f"{path}?v={hashlib.sha256(data).hexdigest()[:8]}"
+
 
 def _svg(d):
     return f'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
@@ -208,7 +217,7 @@ def footer():
     <nav aria-label="Footer"><a href="/about.html">About</a><a href="/glossary.html">Glossary</a><a href="/guides.html">All guides</a><a href="/sitemap.xml">Sitemap</a></nav>
   </div></div>
 </footer>
-<script src="/assets/js/site.js" defer></script>'''
+<script src="{asset("/assets/js/site.js")}" defer></script>'''
 
 
 def faq_ld(prose):
@@ -240,7 +249,7 @@ def head(custom, breadcrumb=None, prose=None):
 <meta name="theme-color" content="#0b1220">
 <meta name="google-site-verification" content="XtDfPVoqamtLizllmKS9AjjZ2Bo2gI86KVIZeBtXQ_c">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="{asset("/assets/css/site.css")}">
 <link rel="alternate" type="application/rss+xml" title="{NAME}" href="/feed.xml">
 {"" if "noindex" in custom else ROBOTS}<!--head-->
 {custom.strip()}
